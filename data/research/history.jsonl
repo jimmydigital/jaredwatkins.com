@@ -70,3 +70,22 @@
 {"date": "2026-11-14", "event": "modified", "path": "changelog/index.md", "lastmod": "2026-11-14", "hash": "91e364585d381bd4"}
 {"date": "2026-11-14", "event": "modified", "path": "relocation/_index.md", "lastmod": "2026-11-14", "hash": "01f620ea5458a575"}
 {"date": "2026-11-14", "event": "added", "path": "relocation/tacoma-wa.md", "hash": "a6cd1c2dc799d971"}
+{"date": "2026-12-23", "event": "modified", "path": "changelog/index.md", "lastmod": "2026-12-23", "hash": "e9f28d712f02660a"}
+{"date": "2026-12-23", "event": "modified", "path": "datacenters/power-infrastructure/_index.md", "lastmod": "2026-12-23", "hash": "ad0e63087c1ea148"}
+{"date": "2026-12-23", "event": "added", "path": "datacenters/power-infrastructure/solid-state-transformers.md", "hash": "393fe38f1b39bc3d"}
+{"date": "2026-12-23", "event": "modified", "path": "datacenters/power-infrastructure/_index.md", "lastmod": "2026-12-23", "hash": "685d85e2e15304b6"}
+{"date": "2026-12-23", "event": "added", "path": "datacenters/power-infrastructure/dg-matrix.md", "hash": "ad60d74e31b2233b"}
+{"date": "2026-12-23", "event": "added", "path": "datacenters/power-infrastructure/enphase.md", "hash": "61285a9f26985d79"}
+{"date": "2026-12-23", "event": "added", "path": "datacenters/power-infrastructure/heron-power.md", "hash": "c68586fe145f1b1f"}
+{"date": "2026-12-23", "event": "modified", "path": "energy/batteries/tesla-megapack.md", "lastmod": "", "hash": "0cda381ec2dfca16"}
+{"date": "2026-12-23", "event": "reviewed", "path": "energy/batteries/tesla-megapack.md", "last_reviewed": "", "previous": "2026-10-26"}
+{"date": "2026-12-23", "event": "modified", "path": "changelog/index.md", "lastmod": "2026-12-23", "hash": "3c651a940a6b2a4a"}
+{"date": "2026-12-23", "event": "modified", "path": "datacenters/power-infrastructure/_index.md", "lastmod": "2026-12-23", "hash": "14685d4278b11c9a"}
+{"date": "2026-12-23", "event": "modified", "path": "datacenters/power-infrastructure/solid-state-transformers.md", "lastmod": "2026-12-23", "hash": "32fee591d6df4151"}
+{"date": "2026-12-23", "event": "modified", "path": "energy/batteries/tesla-megapack.md", "lastmod": "2026-12-23", "hash": "092953635dab1848"}
+{"date": "2026-12-23", "event": "reviewed", "path": "energy/batteries/tesla-megapack.md", "last_reviewed": "2026-10-26", "previous": ""}
+{"date": "2026-12-23", "event": "modified", "path": "datacenters/power-infrastructure/_index.md", "lastmod": "2026-12-23", "hash": "998f4a08cb257913"}
+{"date": "2026-12-23", "event": "modified", "path": "changelog/index.md", "lastmod": "2026-12-23", "hash": "6698712dbfd253f6"}
+{"date": "2026-12-23", "event": "modified", "path": "datacenters/power-infrastructure/_index.md", "lastmod": "2026-12-23", "hash": "abdf4df840b04b52"}
+{"date": "2026-12-23", "event": "modified", "path": "datacenters/power-infrastructure/enphase.md", "lastmod": "2026-12-23", "hash": "bfa82c209897a408"}
+{"date": "2026-12-23", "event": "modified", "path": "datacenters/power-infrastructure/solid-state-transformers.md", "lastmod": "2026-12-23", "hash": "95087bf928d800f4"}

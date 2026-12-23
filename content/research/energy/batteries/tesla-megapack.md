@@ -1,9 +1,9 @@
 ---
 title: "Tesla Megapack"
 date: 2026-04-03
-lastmod: 2026-10-26
+lastmod: 2026-12-23
 draft: false
-description: "Utility-scale LFP battery energy storage system; world's largest or #2 global BESS integrator by shipments; manufactured at Lathrop Megafactory; Western market price benchmark against which Chinese BESS suppliers are measured."
+description: "Utility-scale LFP battery energy storage system; world's largest or #2 global BESS integrator by shipments; manufactured at Lathrop Megafactory; Western market price benchmark against which Chinese BESS suppliers are measured. Includes the Powercore solid-state transformer."
 research_area: "energy/batteries"
 source_urls:
   - "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026064366/exhibit991111111.htm"
@@ -14,10 +14,14 @@ source_urls:
   - "https://www.batterytechonline.com/battery-manufacturing/tesla-to-open-lfp-battery-plant-in-us-with-catl-equipment-report/"
   - "https://www.teslarati.com/tesla-megapack-pge-monterey-ca-moss-landing/"
   - "https://www.tesla.com/support/energy/tesla-software/autobidder"
+  - "https://www.datacenterdynamics.com/en/news/tesla-unveils-powercore-solid-state-transformer-platform-aimed-at-data-centers/"
+  - "https://electrek.co/2026/11/17/tesla-powercore-solid-state-transformer-heron-link/"
+  - "https://www.energy-storage.news/teslas-solid-state-transformer-got-everybodys-attention-how-does-it-compare-to-other-ssts/"
 last_reviewed: 2026-10-26
 stale_after_days: 90
 related:
   - "energy/batteries/_index.md"
+  - "datacenters/power-infrastructure/solid-state-transformers.md"
 ---
 
 > **⚠ Disclaimer:** This entry may be incomplete, out of date, or inaccurate. It is AI-maintained on a best-effort basis. Do not rely on it as a sole source — verify claims independently using the sources listed below.
@@ -37,8 +41,8 @@ Tesla Megapack is a utility-scale battery energy storage system (BESS) manufactu
 - **Manufactured:** Megafactory, Lathrop, CA (40 GWh/year target capacity = ~10,000 units/year)
 - **Additional plants:** Shanghai Megafactory (10,000 units/year, production began Q1 2025); Brookshire, Texas Megafactory (planned ramp late 2026, 50 GWh/year target)
 - **Global market position:** #1 or #2 BESS integrator globally; 15% market share (2024, Wood Mackenzie); 39% market share in North America (2024)
-- **2024 financial:** Tesla Energy division: $10.086B revenue; 31.4 GWh deployed; 31.4% operating margin
-- **2025 performance:** 32.5 GWh deployed through Q3 2025 (tracking for >60 GWh annual run-rate); $3.415B revenue in Q3 2025 (+44% YoY)
+- **2024 financial:** Tesla Energy division: \$10.086B revenue; 31.4 GWh deployed; 31.4% operating margin
+- **2025 performance:** 32.5 GWh deployed through Q3 2025 (tracking for >60 GWh annual run-rate); \$3.415B revenue in Q3 2025 (+44% YoY)
 - **Key projects:** Moss Landing CA (730 MWh, operational 2022); Elkhorn CA (182.5 MW upsize option to 6-hour duration); Cernay-lès-Reims France (480 MWh, target 2026)
 - **Software:** Autobidder (real-time market optimization and grid dispatch software integrated into all utility-scale deployments)
 
@@ -62,14 +66,36 @@ This software-hardware integration is a material competitive differentiator: whi
 
 **Manufacturing:** Tesla's Megafactory in Lathrop, California, is a conversion of a former JCPenney distribution center, achieving rapid manufacturing ramp-up (groundbreaking 2021, first units 2022, 15,000+ units by 2024). The facility targets 40 GWh annual output, equivalent to ~10,000 Megapack 2 XL units. Shanghai Megafactory began production in Q1 2025 with similar capacity, and Texas Megafactory (Brookshire) will ramp in late 2026 at 50 GWh/year, supporting faster production scaling to serve global demand.
 
+## Powercore Solid-State Transformer
+
+Announced on November 17, 2026, Powercore combines a medium-voltage [solid-state transformer]({{< relref "solid-state-transformers.md" >}}), inverter and solid-state breaker in one enclosure. Tesla targets solar, battery storage and 800 VDC data centers, with first units operating in 2027.
+
+| Item | Tesla specification |
+|------|---------------------|
+| Continuous rating | 7.4 MW / 9 MVA at 34.5 kV AC |
+| Grid-forming peak | 10 MVA |
+| AC voltage | 10–34.5 kV |
+| DC voltage | 800–2,000 V |
+| Peak efficiency | 98.86% |
+| Operating range | -40°C to 55°C |
+| Warranty | Up to 25 years |
+| Manufacturing | United States |
+
+- **With Megapack:** Megapack connects on the DC bus, replacing the separate inverter-output and transformer step used in a Megapack-plus-transformer layout, and provides the stored energy for grid-forming.
+- **Data centers:** Powercore converts medium voltage directly to 800 VDC. Tesla says it is working with NVIDIA on 800 VDC designs; NVIDIA DSX Ready certification was reported as in progress.
+- **Protection and service:** The built-in breaker clears faults in about 100 µs, the unit contains no flammable oil, and components are field-serviceable.
+- **Not stated:** Price, named customers and an explicit bidirectional rating for the data center configuration were not found. Published availability figures differ between sources (99.9% to 99.99% system guarantees).
+
 ## Notable Developments
+
+- **2026-11:** Tesla unveils Powercore, with units operating from 2027. ([DCD](https://www.datacenterdynamics.com/en/news/tesla-unveils-powercore-solid-state-transformer-platform-aimed-at-data-centers/))
 
 - **2026-Q3:** Tesla reports 13.7 GWh of energy storage deployed in the quarter. ([Tesla Q3 2026 release](https://www.sec.gov/Archives/edgar/data/0001318605/000162828026064366/exhibit991111111.htm))
 - **2025-Q4 (planned):** Cernay-lès-Reims France facility (240 MW / 480 MWh) grid commissioning targeted; March 2026 commercial operation date.
-- **2025-Q3:** Tesla Energy division deployed 32.5 GWh year-to-date; reported $3.415B quarterly revenue with 44% YoY growth. CFO noted tariff impact (~$200M in Q3 alone) accelerating shift from CATL to domestic LG Energy Solution cells.
+- **2025-Q3:** Tesla Energy division deployed 32.5 GWh year-to-date; reported \$3.415B quarterly revenue with 44% YoY growth. CFO noted tariff impact (~\$200M in Q3 alone) accelerating shift from CATL to domestic LG Energy Solution cells.
 - **2025-Q1:** Shanghai Megafactory production began, targeting 10,000 units/year.
 - **2025:** Tesla LFP cell manufacturing facility in North America neared completion; shift from CATL-only sourcing toward dual sourcing (CATL + LG Energy Solution) to mitigate U.S. import tariffs.
-- **2024:** Tesla Energy division revenue: $10.086B; 31.4 GWh deployed globally; maintained #1 market position globally (15% share) and North America (39% share, per Wood Mackenzie). Megapack 3 introduced with increased AC energy capacity (up to 5 MWh vs. 3.9 MWh prior generation).
+- **2024:** Tesla Energy division revenue: \$10.086B; 31.4 GWh deployed globally; maintained #1 market position globally (15% share) and North America (39% share, per Wood Mackenzie). Megapack 3 introduced with increased AC energy capacity (up to 5 MWh vs. 3.9 MWh prior generation).
 - **2024-06:** Moss Landing facility (182.5 MW / 730 MWh, with 6-hour upsize option to 1.1 GWh) operating since 2022, demonstrating long-duration capability. One of the largest single BESS installations in North America.
 - **2023:** Tesla took #1 global BESS position from Sungrow (Wood Mackenzie ranking).
 - **2022-06:** Moss Landing and Elkhorn battery projects (PG&E partnership) commissioned; 256 Megapacks total, 182.5 MW / 730 MWh.
@@ -125,6 +151,19 @@ This means Tesla and its Chinese BESS competitors bid against one another for CA
 - Thermal management components — cooling systems from OEM industrial suppliers
 
 ## Claim Verification
+
+### Claim: Powercore reaches 98.86% peak efficiency
+**Status:** Unverified
+
+**Supporting sources:**
+- [Electrek](https://electrek.co/2026/11/17/tesla-powercore-solid-state-transformer-heron-link/) — Tesla specification
+
+**Refuting / questioning sources:**
+- No independent measurement found; a peak figure is not comparable with typical-load efficiency
+
+**Summary:** Company specification for a product not yet in operation.
+
+---
 
 ### Claim: Tesla Megapack is the world's largest BESS integrator by shipments (2024)
 
@@ -191,12 +230,12 @@ This means Tesla and its Chinese BESS competitors bid against one another for CA
 
 ---
 
-### Claim: Tesla Energy division achieved $10.086B revenue in 2024 and 31.4 GWh deployment
+### Claim: Tesla Energy division achieved \$10.086B revenue in 2024 and 31.4 GWh deployment
 
 **Status:** Verified
 
 **Supporting sources:**
-- [ESS News, Jan 2025](https://www.ess-news.com/2025/01/30/teslas-2024-energy-storage-revenue-surpasses-10-billion/) — "Tesla's 2024 energy storage revenue surpasses $10 billion"
+- [ESS News, Jan 2025](https://www.ess-news.com/2025/01/30/teslas-2024-energy-storage-revenue-surpasses-10-billion/) — "Tesla's 2024 energy storage revenue surpasses \$10 billion"
 - [Energy Storage News, Jan 2025](https://www.energy-storage.news/tesla-reports-record-energy-storage-deployments-and-profit-ahead-of-vote-on-musks-monster-pay-proposal/) — Record deployments; financial disclosures
 - [Statista, 2024](https://www.statista.com/statistics/821998/revenue-of-tesla-energy-generation-and-storage/) — Tesla Energy revenue figures
 
@@ -204,6 +243,9 @@ This means Tesla and its Chinese BESS competitors bid against one another for CA
 
 ## Sources
 
+- [DCD: Tesla unveils Powercore](https://www.datacenterdynamics.com/en/news/tesla-unveils-powercore-solid-state-transformer-platform-aimed-at-data-centers/)
+- [Electrek: Powercore specifications](https://electrek.co/2026/11/17/tesla-powercore-solid-state-transformer-heron-link/)
+- [Energy-Storage.news: SST comparison](https://www.energy-storage.news/teslas-solid-state-transformer-got-everybodys-attention-how-does-it-compare-to-other-ssts/)
 - [Tesla Megapack Official Product](https://www.tesla.com/megapack)
 - [Tesla Megapack Design Configurator & Specs](https://www.tesla.com/megapack/design)
 - [Wood Mackenzie Global BESS Integrator Rankings (Aug 2025)](https://www.woodmac.com/press-releases/tesla-remains-the-top-global-producer-of-battery-energy-storage-systems-in-2024-but-sungrow-narrows-the-gap/)
