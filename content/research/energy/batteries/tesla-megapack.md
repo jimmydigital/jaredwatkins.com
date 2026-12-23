@@ -68,7 +68,7 @@ This software-hardware integration is a material competitive differentiator: whi
 
 ## Powercore Solid-State Transformer
 
-Announced on November 17, 2026, Powercore combines a medium-voltage [solid-state transformer]({{< relref "solid-state-transformers.md" >}}), inverter and solid-state breaker in one enclosure. Tesla targets solar, battery storage and 800 VDC data centers, with first units operating in 2027.
+Announced on November 17, 2026, Powercore combines a medium-voltage [solid-state transformer]({{< relref "../../datacenters/power-infrastructure/solid-state-transformers.md" >}}), inverter and solid-state breaker in one enclosure. Tesla targets solar, battery storage and 800 VDC data centers, with first units operating in 2027.
 
 | Item | Tesla specification |
 |------|---------------------|

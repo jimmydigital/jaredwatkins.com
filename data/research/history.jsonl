@@ -89,3 +89,6 @@
 {"date": "2026-12-23", "event": "modified", "path": "datacenters/power-infrastructure/_index.md", "lastmod": "2026-12-23", "hash": "abdf4df840b04b52"}
 {"date": "2026-12-23", "event": "modified", "path": "datacenters/power-infrastructure/enphase.md", "lastmod": "2026-12-23", "hash": "bfa82c209897a408"}
 {"date": "2026-12-23", "event": "modified", "path": "datacenters/power-infrastructure/solid-state-transformers.md", "lastmod": "2026-12-23", "hash": "95087bf928d800f4"}
+{"date": "2026-12-23", "event": "modified", "path": "changelog/index.md", "lastmod": "2026-12-23", "hash": "153392dd458b119e"}
+{"date": "2026-12-23", "event": "modified", "path": "energy/batteries/tesla-megapack.md", "lastmod": "2026-12-23", "hash": "2d8cccd7bab03fdf"}
+{"date": "2026-12-23", "event": "modified", "path": "energy/batteries/tesla-megapack.md", "lastmod": "2026-12-23", "hash": "ba702d190132a8a1"}
