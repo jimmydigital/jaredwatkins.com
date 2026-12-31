@@ -1,7 +1,7 @@
 ---
 title: "How LLMs Are Trained: Pretraining"
 date: 2026-06-10
-lastmod: 2026-06-10
+lastmod: 2026-12-30
 draft: false
 description: "The pretraining process that produces a base language model: data scale, tokenization, next-token prediction, transformer architecture, and what the model actually learns."
 research_area: "local-llm-finetuning/fundamentals"
@@ -10,7 +10,7 @@ source_urls:
   - "https://arxiv.org/abs/2005.14165"
   - "https://arxiv.org/abs/2302.13971"
   - "https://huggingface.co/docs/transformers/main/en/model_doc/llama"
-last_reviewed: 2026-06-10
+last_reviewed: 2026-12-30
 stale_after_days: 180
 ---
 
@@ -24,7 +24,7 @@ A large language model begins as a transformer neural network trained on trillio
 
 - **Objective:** Next-token prediction (autoregressive language modeling)
 - **Architecture:** Transformer (attention-based; "Attention Is All You Need," Vaswani et al. 2017)
-- **Typical data scale:** 1–15 trillion tokens (Llama 3.1 used ~15T tokens)
+- **Typical data scale:** Low trillions to 40T+ tokens (Llama 3.1 ~15.6T; Llama 4 pretrained on ~40T; frontier closed models often higher)
 - **Typical compute scale:** Thousands of GPUs for weeks to months
 - **Output:** A base model — a general-purpose text completion engine, not yet an assistant
 
@@ -40,10 +40,15 @@ A large language model begins as a transformer neural network trained on trillio
 
 **Scale and the emergent capability curve.** Capability does not scale linearly with model size or compute. Smaller models below certain parameter thresholds lack the capacity to reliably perform multi-step reasoning. The Chinchilla scaling laws (Hoffmann et al. 2022) provided the first systematic analysis of the compute-optimal ratio of model parameters to training tokens: roughly 20 tokens per parameter. Models trained on too little data for their size are "undertrained" — the weights have capacity that was never filled. This matters when selecting a base model for fine-tuning: a well-trained 7B model often outperforms a poorly-trained 13B on domain-specific tasks.
 
-**Instruction tuning and RLHF.** A base model becomes an assistant through a second training stage: supervised fine-tuning (SFT) on instruction-following examples, optionally followed by reinforcement learning from human feedback (RLHF) or direct preference optimization (DPO). Open-source base models like Llama 3.1 8B Base are the raw pretrained weights before this stage. Instruction-tuned variants (Llama 3.1 8B Instruct) have already been through SFT and alignment. When building a specialist model, you typically start from an Instruct variant and apply further fine-tuning to add domain knowledge — you're building on top of existing instruction-following behavior, not rebuilding it from scratch.
+**Instruction tuning and alignment.** A base model becomes an assistant through post-training: supervised fine-tuning (SFT) on instruction-following examples, then preference optimization (DPO, IPO, or RLHF-class methods). Most open **Base** checkpoints on Hugging Face (e.g. `Qwen3-8B-Base`, `Llama-3.1-8B`) are raw pretraining outputs; **Instruct** or **chat** variants include SFT and often preference tuning. **Reasoning-first models** (Qwen3 thinking mode, Phi-4-reasoning, DeepSeek-R1 distills) add long chain-of-thought SFT on top of the same pretraining stack. For a domain specialist, start from an Instruct (or reasoning-tuned) checkpoint and fine-tune further — you extend existing instruction-following rather than rebuilding it.
+
+**MoE pretraining.** Sparse MoE models (Llama 4 Scout/Maverick, Qwen3-30B-A3B, Mixtral) still use the same next-token objective; routing layers are trained jointly so each token activates a subset of experts. Fine-tuning must account for frozen or slowly updated routers — see the MoE section in [LoRA and QLoRA]({{< relref "lora-qlora.md" >}}).
 
 ## Notable Developments
 
+- **2026:** Meta’s newer downloadable open weights use the **Muse** name (e.g. Muse Glimmer 30B Apache 2.0, Muse Spark Open MoE); **Llama 4** (April 2025) remains the latest Llama-branded open release — Behemoth was previewed but not shipped
+- **2025-04:** **Qwen3** (Alibaba) — dense 0.6B–32B plus MoE 30B-A3B and 235B-A22B; Apache 2.0 base weights on Hugging Face; hybrid thinking/non-thinking instruct variants
+- **2025-04:** **Llama 4 Scout/Maverick** (Meta) — first Llama MoE generation; 17B active per token; natively multimodal pretraining; Llama 4 Community License (gated download)
 - **2025:** Llama 3.1 (Meta) — 8B/70B/405B models trained on 15.6T tokens; multilingual; 128K context; released under a permissive license enabling fine-tuning
 - **2024:** Mistral 7B v0.3 and Mixtral 8x7B — strong base models at the 7B scale; sliding window attention; Apache 2.0 license
 - **2024:** Gemma 2 (Google DeepMind) — 2B/9B/27B models; strong performance per parameter; permissive license

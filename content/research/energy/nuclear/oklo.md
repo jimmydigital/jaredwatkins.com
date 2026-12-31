@@ -1,16 +1,16 @@
 ---
 title: "Oklo"
 date: 2026-03-25
-lastmod: 2026-03-25
+lastmod: 2026-12-30
 draft: false
-description: "Santa Clara sodium fast microreactor developer; NYSE: OKLO; Sam Altman chairman; groundbreaking at Idaho National Laboratory September 2025 (Kiewit as contractor); Aurora 75 MWe fast fission reactor; HALEU fuel dependent; ~18 GW order book including Meta, Switch, Equinix, Wyoming Hyperscale; Vertiv partnership for integrated power/cooling; commercial operation target 2027-2028."
+description: "Santa Clara sodium fast reactor developer (NYSE: OKLO); Aurora-INL under DOE Reactor Pilot Program (PDSA approved June 2026; structural construction underway; company targets 2028 operations under DOE authorization while preserving NRC licensing optionality); Groves isotope test reactor critical Aug 2026; ~$3.1B liquidity Q3 2026; HALEU and LOI-heavy order book remain key risks."
 research_area: "energy/nuclear"
 source_urls:
   - "https://oklo.com/"
   - "https://oklo.com/newsroom/news-details/2025/Oklo-Advances-Licensing-with-Completion-of-NRC-Readiness-Assessment/default.aspx"
   - "https://www.datacenterdynamics.com/en/news/oklo-boosts-aurora-reactor-capacity-to-75mw-to-power-ai-data-centers/"
   - "https://www.utilitydive.com/news/oklo-aurora-smr-advanced-nuclear-reactor-supply-agreement-data-center-developer-switch/735933/"
-last_reviewed: 2026-08-27
+last_reviewed: 2026-12-30
 stale_after_days: 90
 related:
   - "energy/nuclear/_index.md"
@@ -22,14 +22,14 @@ related:
 
 ## Summary
 
-Oklo (NYSE: OKLO) is a Santa Clara, California advanced fission company developing the Aurora powerhouse — a sodium-cooled fast reactor using metallic HALEU fuel. It is the most datacenter-focused nuclear developer, with an ~18 GW order book spanning Meta, Switch, Equinix, Wyoming Hyperscale, Prometheus Hyperscale, and Diamondback Energy. Oklo went public via SPAC merger in May 2024. Sam Altman (OpenAI CEO) is chairman. The company broke ground on its first Aurora unit at Idaho National Laboratory in September 2025 with Kiewit as lead constructor, targeting commercial operation in late 2027 or early 2028. Key risks: HALEU fuel supply (Oklo has a DOE fuel agreement for the INL unit, but commercial-scale HALEU supply beyond the first unit is unresolved); first-of-a-kind licensing (the NRC rejected Oklo's original Combined License Application in 2022 and the company restarted the process; a new COLA Phase 1 submission is planned for 2025); and the size of the order book relative to the company's demonstrated execution — the ~18 GW of agreements is almost entirely nonbinding LOIs.
+Oklo (NYSE: OKLO) is a Santa Clara, California advanced fission company developing the Aurora powerhouse — a sodium-cooled fast reactor using metallic HALEU fuel. It is the most datacenter-focused nuclear developer, with an ~18 GW order book spanning Meta, Switch, Equinix, Wyoming Hyperscale, Prometheus Hyperscale, and Diamondback Energy. Oklo went public via SPAC merger in May 2024. Sam Altman (OpenAI CEO) is chairman. The company broke ground on **Aurora-INL** in September 2025 with Kiewit as lead constructor and is now pursuing **DOE Reactor Pilot Program authorization** as the primary path to first operation (**company target 2028**), while keeping NRC licensing optionality open. Oklo achieved **first criticality** at the separate **Groves** isotope test reactor in Texas in August 2026. Key risks remain **HALEU supply** beyond the first core, **DOE/NRC regulatory timing** (final DSA expected ~2028), and an **~18 GW order book** that is still overwhelmingly nonbinding LOIs.
 
 ## Key Facts
 
 - **Founded:** 2013
 - **HQ:** Santa Clara, CA
 - **Type:** Public (NYSE: OKLO); went public via SPAC May 2024
-- **Balance sheet (Q2 2026):** $3.0B cash and marketable securities at June 30, 2026; stockholders' equity $3.3B; YTD net loss $81.6M; YTD revenue $1.2M; accumulated deficit $322.4M; 2026 capex guidance raised to $400–500M
+- **Balance sheet (Q3 2026):** **$3.1B** cash and marketable securities at Sept 30, 2026 ($1.5B cash, $1.6B marketable debt securities); YTD net loss **$123.3M**; YTD revenue **$1.2M**; Q3 net loss $41.7M; 2026 capex guidance **$400–500M**
 - **Chairman:** Sam Altman (CEO of OpenAI; co-founder of SPAC that merged with Oklo)
 - **CEO / Co-Founder:** Jacob DeWitte
 - **Co-Founder / COO:** Caroline Cochran
@@ -43,9 +43,10 @@ Oklo (NYSE: OKLO) is a Santa Clara, California advanced fission company developi
   - Groundbreaking: **September 2025**
   - Constructor: **Kiewit** (announced as lead constructor)
   - NRC status: **No COLA is publicly docketed as of Aug 2026.** The NRC's Aurora page still reflects the March 2020 custom COLA denied without prejudice in January 2022 and is no longer updated. Oklo is rebuilding its NRC path via topical reports — the **Principal Design Criteria topical report was approved May 6, 2026** in under half the normal review time and is referenceable in future applications. Company materials reference a planned Aurora-OH site-specific COLA (company-sourced, uncorroborated)
-  - Construction status (Aug 2026): site mobilization underway; excavation for the reactor area near completion
-  - DOE authorization: Nuclear Safety Design Agreement approved March 2026; **Preliminary Documented Safety Analysis approved June 11, 2026**; final DSA approval and a readiness review still ahead of startup authorization
-  - Commercial operation target: **2028** (company guidance as of Q2 2026)
+  - Construction status (Q3 2026): **reactor-area structural work and rebar installation underway** per company update deck; excavation largely complete
+  - DOE authorization: NSDA approved March 2026; **PDSA approved June 11, 2026** (enables safety-related construction); **final DSA expected ~2028** ahead of startup authorization; readiness review still required
+  - **Regulatory strategy:** Aurora-ID proceeding primarily under **DOE RPP authorization**; Oklo submitted **Licensing Project Plan Q3 2026 update** to NRC and cites the **NRC Part 53 final rule (effective Nov 25, 2026)** as a potential path to leverage DOE operating data for later NRC licensing
+  - Commercial operation target: **2028** (company guidance as of Q3 2026 earnings call, under DOE pathway)
 - **Groves Isotope Test Reactor — Lockhart, TX (NEW):**
   - **First criticality August 5–6, 2026** — sources disagree on the date (Oklo's press release and ANS say Aug 6 at 9:19 p.m. EDT; DOE, NucNet and Oklo's own Q2 slides say Aug 5)
   - 15 MWt **pool-type, water-cooled, non-pressurized** test reactor on a private greenfield site south of Austin; built by Oklo subsidiary **Atomic Alchemy**
@@ -75,6 +76,8 @@ Oklo (NYSE: OKLO) is a Santa Clara, California advanced fission company developi
 
 ## Notable Developments
 
+- **2026-11-06:** **Q3 2026 results** — $3.1B liquidity; YTD net loss $123.3M; construction progressing on Aurora-INL; management reiterates **final DSA ~2028** and flexibility to operate under DOE authorization (including potential direct data-center power sales) before NRC conversion. ([Oklo Q3 2026 update deck](https://s203.q4cdn.com/103172959/files/content_files/Oklo-3Q26-Company-Update-Deck.pdf))
+- **2026-10-26:** NRC publishes **final Part 53 rule** (effective Nov 25, 2026) on using data from DOE-authorized reactors to support NRC license applications — cited in Oklo's Q3 10-Q as relevant to future Aurora licensing. ([NRC rulemaking context per Oklo 10-Q](https://www.sec.gov/))
 - **2026-08-05/06:** **Groves Isotope Test Reactor achieves first criticality** at Lockhart, TX — fifth DOE-authorized reactor critical under the Reactor Pilot Program and the first on private land; greenfield to criticality in under a year. ([ANS](https://www.ans.org/news/article-8277/oklos-isotope-test-reactor-achieves-criticality/); [DOE](https://www.energy.gov/ne/articles/office-nuclear-energy-celebrates-fifth-advanced-reactor-criticality); [POWER](https://www.powermag.com/oklos-groves-becomes-fifth-doe-pilot-reactor-to-reach-criticality-first-on-private-land/))
 - **2026-08:** Q2 2026 results — $3.0B cash and marketable securities; YTD net loss $81.6M on $1.2M revenue; 2026 capex guidance raised to $400–500M; Meta and Equinix have both made advance payments. ([Q2 slides](https://www.investing.com/news/company-news/oklo-q2-2026-slides-first-criticality-achieved-3b-liquidity-93CH-4846923))
 - **2026-06-11:** DOE approves the **Preliminary Documented Safety Analysis** for the Aurora Powerhouse at INL — a DOE Reactor Pilot Program authorization step, **not** an NRC licence. ([Oklo](https://oklo.com/newsroom/news-details/2026/U-S--Department-of-Energy-Approves-Preliminary-Documented-Safety-Analysis-for-Aurora-Powerhouse-at-Idaho-National-Laboratory/default.aspx); [WNN](https://www.world-nuclear-news.org/articles/doe-approval-milestone-for-oklo-reactor))
@@ -110,7 +113,7 @@ Oklo (NYSE: OKLO) is a Santa Clara, California advanced fission company developi
 - **Role:** Co-founder and COO
 - **Background:** Aerospace engineering background; MIT; nuclear power systems research; operational leadership alongside DeWitte since founding
 
-### People — Last Reviewed: 2026-03-25
+### People — Last Reviewed: 2026-12-30
 
 ## Supply Chain Position
 
@@ -141,17 +144,17 @@ Oklo (NYSE: OKLO) is a Santa Clara, California advanced fission company developi
 
 **Summary:** The order book demonstrates genuine customer interest and marketing traction. It should not be read as contracted revenue. Track binding PPA conversion rate as the real commercial signal.
 
-### Claim: Commercial operation "late 2027 or early 2028" for INL Unit 1
-**Status:** Aspirational; NRC licensing is the critical path dependency
+### Claim: Commercial operation **2028** for Aurora-INL (company guidance)
+**Status:** Aspirational but now tied to the **DOE authorization pathway**, not a near-term NRC COLA
 
-**Supporting:** Groundbreaking completed (September 2025); Kiewit (credible constructor) engaged; Siemens Energy on steam cycle; INL site has existing nuclear infrastructure
+**Supporting:** Groundbreaking September 2025; Kiewit constructor; PDSA approved June 2026 enabling safety-related construction; active structural work Q3 2026; $3.1B liquidity funds capex
 
 **Refuting / questioning:**
-- 2027–2028 commercial operation requires completing the NRC COLA (Phase 1 submission ~2025, Phase 2 and full review likely 24–36 months minimum) — this timeline is very aggressive; NRC has historically taken 3–5 years to review novel reactor COLAs
-- The 75 MWe uprate from the original design introduces additional engineering work that wasn't in the original (rejected) COLA
-- The 2022 NRC rejection demonstrated that Oklo's NRC engagement has been more contentious than initially projected
+- **Final DSA** and **readiness review** remain before DOE startup authorization; management places final DSA **~2028**, which crowds the same window as the operations target
+- First-of-a-kind sodium fast reactor construction and HALEU fuel fabrication (A3F startup planned 2027) can slip independently of financing
+- NRC license timing is deliberately deferred; conversion to NRC jurisdiction adds post-2028 work if required for unrestricted commercial power sales
 
-**Summary:** 2028 is possible only if the NRC review moves at unprecedented speed for a novel design. 2029–2030 is a more realistic expectation. Track Phase 1 COLA acceptance and NRC review schedule as the key milestones.
+**Summary:** Treat **2028** as company guidance under DOE oversight, not a verified schedule. Slippage into **2029** is plausible if DSA/readiness or fuel fab slips. Track DSA submittal, construction progress photos/milestones, and A3F commissioning.
 
 ## Sources
 

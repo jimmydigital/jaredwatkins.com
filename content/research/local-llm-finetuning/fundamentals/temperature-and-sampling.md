@@ -1,13 +1,13 @@
 ---
 title: "Temperature and Sampling"
 date: 2026-06-10
-lastmod: 2026-06-10
+lastmod: 2026-12-30
 draft: false
 description: "What temperature actually is in LLM inference, how it reshapes the probability distribution over next tokens, how it interacts with top-p and top-k sampling, and why the right setting depends entirely on the task."
 research_area: "local-llm-finetuning/fundamentals"
 source_urls:
   - "https://arxiv.org/abs/2002.06440"
-last_reviewed: 2026-06-10
+last_reviewed: 2026-12-30
 stale_after_days: 180
 ---
 
@@ -94,7 +94,7 @@ Temperature interacts with reasoning in a less obvious way. Modern models — es
 
 **Low temperature during reasoning** causes the model to commit to its first hypothesis quickly and follow it deterministically. This is fast and often correct when the problem is straightforward. But if the initial reasoning path is wrong, low temperature means the model will confidently elaborate on a wrong answer rather than reconsidering.
 
-**Moderate temperature during reasoning** allows the model to explore more of the reasoning space — occasionally taking a less-obvious path that turns out to be correct. This is why some reasoning model deployments use slightly higher temperature (0.3–0.7) during the thinking phase and then collapse to low temperature (0.1) for the final answer extraction. The model "brainstorms" its way to a better answer then commits precisely.
+**Moderate temperature during reasoning** allows the model to explore more of the reasoning space — occasionally taking a less-obvious path that turns out to be correct. Reasoning-tuned models (**Qwen3** thinking mode, Phi-4-reasoning, R1-style distills) often emit a long internal trace before the user-visible answer; some deployments use slightly higher temperature (0.3–0.7) on the trace and **0.0–0.2** when extracting or presenting the final command/config. The template (which tokens are “thinking” vs “answer”) is model-specific — temperature still applies only to the softmax before each sampled token.
 
 For a network troubleshooting model, this distinction matters. A model diagnosing "OSPF neighbor stuck in EXSTART" with T=0.0 throughout will commit to its first hypothesis (MTU mismatch, the most common cause) and drive toward that conclusion even if subsequent show command output suggests otherwise. A model with slightly higher temperature during its reasoning turns is more likely to consider the second and third possibilities (authentication mismatch, duplicate router ID) before committing.
 
@@ -139,6 +139,11 @@ Setting temperature to exactly 0 is called **greedy decoding** — the model alw
 Greedy decoding sounds ideal for a command-generation tool, but it has a subtle failure mode: once the model starts generating a suboptimal sequence, it cannot escape it. If the highest-probability first token locks the generation into a path where subsequent tokens are less optimal than they would have been with a different start, greedy decoding follows that path to the end. This is the same problem as a greedy algorithm in computer science — locally optimal choices don't always produce globally optimal results.
 
 In practice, T=0.1 (very low but nonzero) often outperforms T=0.0 for technical command generation because the tiny amount of randomness allows occasional recovery from suboptimal token choices early in generation. The difference is small but measurable in output quality evaluations.
+
+## Notable Developments
+
+- **2025-2026:** Reasoning models popularized **two-phase sampling** (exploratory trace, deterministic answer); Ollama and vLLM expose the same `temperature` / `top_p` knobs — no separate API unless the server maps “thinking” to a different request profile
+- **Unchanged:** Nucleus (top-p) sampling from Holtzman et al. remains the default pairing with low temperature for factual/CLI tasks
 
 ## Sources
 

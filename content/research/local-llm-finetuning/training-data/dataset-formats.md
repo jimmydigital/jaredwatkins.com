@@ -1,7 +1,7 @@
 ---
 title: "Dataset Formats for Fine-Tuning"
 date: 2026-06-10
-lastmod: 2026-06-10
+lastmod: 2026-12-30
 draft: false
 description: "The three standard dataset formats used for LLM instruction fine-tuning — Alpaca, ShareGPT, and ChatML — with examples and guidance on when to use each."
 research_area: "local-llm-finetuning/training-data"
@@ -9,7 +9,7 @@ source_urls:
   - "https://github.com/tatsu-lab/stanford_alpaca"
   - "https://huggingface.co/datasets/anon8231489123/ShareGPT_Vicuna_unfiltered"
   - "https://github.com/openai/openai-cookbook"
-last_reviewed: 2026-06-10
+last_reviewed: 2026-12-30
 stale_after_days: 180
 ---
 
@@ -23,7 +23,7 @@ Fine-tuning requires a dataset formatted to match the model's expected input str
 
 - **Alpaca:** Single-turn; instruction + optional input + output; easiest to generate
 - **ShareGPT:** Multi-turn; conversation history; natural for dialog-style interaction
-- **ChatML:** OpenAI's internal format; used by Llama 3.1, Mistral, and most 2024+ models
+- **ChatML / chat template:** Role-tagged messages; rendered via each model's **chat template** (Llama 3.x, Qwen3, Mistral 3, Gemma) — usually stored in the Hugging Face `tokenizer_config.json`
 - **File format:** JSONL (one JSON object per line) for all three
 - **Recommended for network expert:** ChatML with multi-turn examples
 
@@ -66,7 +66,7 @@ Fine-tuning requires a dataset formatted to match the model's expected input str
 }
 ```
 
-**ChatML format.** The format used internally by OpenAI and adopted by Llama 3.1, Mistral Instruct v3, and most 2024+ open-source models. Uses special role tokens in the tokenizer. In raw form:
+**ChatML / Hugging Face `messages` format.** Modern instruct models (Llama 3.1+, Qwen3, Mistral 3, Gemma) expect multi-turn data as a `messages` array; training frameworks call `tokenizer.apply_chat_template(..., tokenize=False)` to produce the exact byte sequence the base model saw during SFT. Special tokens differ by family (`<|im_start|>` / `<|eot_id|>` / `<|im_start|>user` variants). In raw form (Llama-style ChatML):
 
 ```
 <|im_start|>system
@@ -77,7 +77,7 @@ Show me the BGP summary on this router<|im_end|>
 show bgp summary<|im_end|>
 ```
 
-In JSONL format for training frameworks like Axolotl or Unsloth:
+In JSONL for **Axolotl**, **Unsloth**, **TRL**, and **ms-swift** (converged on the same schema as of 2025–2026):
 
 ```json
 {
@@ -88,6 +88,10 @@ In JSONL format for training frameworks like Axolotl or Unsloth:
   ]
 }
 ```
+
+**ShareGPT → messages conversion.** Legacy ShareGPT uses `from: human|gpt`. Importers map `human` → `user`, `gpt` → `assistant`. Always normalize role names before training; mixed schemas in one JSONL file cause silent corruption.
+
+**Template alignment rule.** The chat template used at fine-tuning time must match inference (Ollama Modelfile `TEMPLATE`, or HF template at merge). Changing only the system prompt at inference while training used a different template prefix is a common source of “the fine-tune does nothing.”
 
 **System prompt role.** The system message sets the model's persona and behavior for the entire conversation. For a network expert model, a well-crafted system prompt is part of the training data: every example should include the same (or similar) system prompt so the model learns to activate the expert persona when that prompt is present. Example:
 
@@ -112,6 +116,11 @@ You are a network engineer expert specializing in Juniper Networks devices (JunO
 - Good coverage: 5,000–10,000 examples
 - Comprehensive specialist: 15,000–30,000 examples
 - Quality matters far more than quantity: 2,000 well-crafted examples consistently outperform 10,000 noisy ones
+
+## Notable Developments
+
+- **2025-2026:** **Hugging Face `messages` + chat template** supersedes hand-rolled ChatML strings for Llama 3.x, Qwen3, and Mistral 3 fine-tunes
+- **2025-2026:** **Reasoning models** may require preserving `thinking` / redacted reasoning spans in training data when distilling behavior — follow each model card's documented template
 
 ## Sources
 

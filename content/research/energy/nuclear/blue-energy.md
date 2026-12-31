@@ -1,16 +1,19 @@
 ---
 title: "Blue Energy"
 date: 2026-03-25
-lastmod: 2026-03-25
+lastmod: 2026-12-30
 draft: false
-description: "Edinburgh-based SMR developer; MIT NSE spinout; co-founded 2023 by Jake Jurewicz and Matt Slotkin; $45M Series A (Oct 2024, Engine Ventures / At One Ventures); shipyard-constructed modular LWR; NRC topical report approved for construction resequencing; 1.5 GW plant at Port of Victoria TX announced for Crusoe AI datacenter campus; gas bridge 2028 → nuclear 2031."
+description: "Edinburgh-based nuclear deployment platform; Victoria TX 2.5 GW gas-plus-nuclear project pairs GE Vernova 7HA.02 gas (~1 GW, 2030) with up to five GVH BWRX-300s (~1.5 GW from 2032); NRC accepted CPA Part 1 Nov 2026; $110M TANEO award Dec 2026; FID targeted 2027."
 research_area: "energy/nuclear"
 source_urls:
   - "https://blueenergy.co/"
   - "https://blueenergy.co/blue-energy-and-crusoe-partner-to-develop-advanced-nuclear-powered-ai-data-center-project-in-port-of-victoria-texas/"
   - "https://blueenergy.co/blue-energy-achieves-key-u-s-nrc-licensing-milestone-paving-the-way-for-power-in-48-months-or-less-with-natural-gas-bridge/"
   - "https://www.datacenterdynamics.com/en/news/crusoe-taps-blue-energy-to-supply-nuclear-power-for-up-to-15gw-data-center-in-port-of-victoria-texas/"
-last_reviewed: 2026-08-27
+  - "https://www.blueenergy.co/news/nrc-accepts-blue-energys-construction-permit-application-for-texas-power-plant"
+  - "https://www.blueenergy.co/news/blue-energy-awarded-110-million-to-build-texas-first-new-nuclear-power-plant-in-40-years"
+  - "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/advanced-reactor-app-proj/blue-energy-center-port-victoria-nuclear-unit-1"
+last_reviewed: 2026-12-30
 stale_after_days: 90
 related:
   - "energy/nuclear/_index.md"
@@ -23,7 +26,7 @@ related:
 
 ## Summary
 
-Blue Energy is an Edinburgh, Scotland-based small modular reactor (SMR) developer founded in 2023 by Jake Jurewicz (CEO) and Matt Slotkin, emerging from MIT's Nuclear Science & Engineering Department. The company designs modular light water reactor (LWR) plants built in existing shipyards and fab yards — applying the manufacturing logic of offshore oil & gas platform construction to nuclear power. Blue Energy claims this approach cuts construction time by ~80% (3 years vs. 10+ traditionally) and cost to ~$5,000/kW (vs. $13,000+/kW for recent stick-built nuclear). The company raised $45M in Series A funding in October 2024 from Engine Ventures and At One Ventures. Its most significant milestone is a partnership with Crusoe announced in late 2024 to develop a 1.5 GW nuclear-powered AI datacenter campus at the Port of Victoria, Texas — with a gas-to-nuclear conversion model: natural gas supplies power from 2028 while nuclear licensing completes, transitioning to nuclear generation by 2031. The U.S. NRC has approved Blue Energy's licensing topical report for its construction resequencing approach, enabling non-nuclear infrastructure to be built before nuclear construction permits are granted. Construction begins Q2 2026; NRC construction permit application filed 2027.
+Blue Energy is an Edinburgh, Scotland-based small modular reactor (SMR) developer founded in 2023 by Jake Jurewicz (CEO) and Matt Slotkin, emerging from MIT's Nuclear Science & Engineering Department. The company designs modular light water reactor (LWR) plants built in existing shipyards and fab yards — applying the manufacturing logic of offshore oil & gas platform construction to nuclear power. Blue Energy claims this approach cuts construction time by ~80% (3 years vs. 10+ traditionally) and cost to ~$5,000/kW (vs. $13,000+/kW for recent stick-built nuclear). The company raised $45M in Series A funding in October 2024 from Engine Ventures and At One Ventures. Its flagship **Blue Energy Center – Port of Victoria** is now a **~2.5 GW gas-plus-nuclear** project (GE Vernova gas first, then up to five GVH BWRX-300s) after the August 2026 restructuring with GE Vernova Hitachi. Blue Energy filed NRC construction-permit application Part 1 in September 2026 (accepted November 2026) and received a **$110M TANEO state award** in December 2026. Company milestones point to **gas power in 2030** and **first nuclear power in 2032**, subject to a **2027 FID**.
 
 **⚑ Direct datacenter overlap:** Blue Energy is the power supplier for Crusoe's Port of Victoria AI datacenter campus. See [Crusoe]({{< relref "../../datacenters/design-construction/crusoe.md" >}}) and [Datacenter Power Infrastructure]({{< relref "../../datacenters/power-infrastructure/_index.md" >}}).
 
@@ -40,7 +43,8 @@ Blue Energy is an Edinburgh, Scotland-based small modular reactor (SMR) develope
 - **Construction method:** Shipyard / fab yard modular prefabrication; transported to operating site
 - **Cost target:** ~$5,000/kW (vs. ~$13,000/kW for recent stick-built US nuclear)
 - **Build time claim:** 48 months or less (with gas bridge); nuclear power online ~36 months after gas bridge
-- **NRC milestone:** Topical report BE-BOPTR-02-NP approved — authorizes construction resequencing approach (non-nuclear non-safety infrastructure can be built before nuclear construction permit)
+- **NRC milestone:** Topical report BE-BOPTR-02-NP approved for construction resequencing; **CPA Part 1 for Blue Energy Center – Port of Victoria Nuclear, Unit 1 (BWRX-300) tendered Sept 15, 2026; NRC accepted for detailed review Nov 13, 2026** — Part 2 expected second half of 2027; NRC target FSER **October 2027**
+- **State support:** **$110M** award from Texas Advanced Nuclear Energy Office (TANEO) **Dec 9, 2026** from the $350M Texas Advanced Nuclear Development Fund (matching funds for equipment and construction)
 - **Key project:** Victoria, TX — originally 1.5 GW for the Crusoe AI datacenter campus, **now restructured as a 2.5 GW "gas-plus-nuclear" project with GE Vernova Hitachi (August 13, 2026)**
   - **⚑ Major change:** rather than Blue Energy's own modular LWR, the nuclear component is now **up to five GE Vernova Hitachi BWRX-300s** (~1.5 GW, COD from 2032), paired with **two GE Vernova 7HA.02 gas turbines** (~1 GW, COD 2030)
   - **FID targeted 2027**; the August 2026 agreement advances engineering design, licensing and safety analysis. Licensing pathway not specified in the announcement
@@ -73,11 +77,10 @@ Blue Energy's core insight is that nuclear plant cost and schedule overruns are 
 - **2025 (early):** NRC approves Blue Energy's licensing topical report (BE-BOPTR-02-NP) — formally authorizes the construction resequencing approach; clarifies which project elements require prior NRC approval and which do not. ([Blue Energy](https://blueenergy.co/blue-energy-achieves-key-u-s-nrc-licensing-milestone-paving-the-way-for-power-in-48-months-or-less-with-natural-gas-bridge/))
 - **2024 (late):** Blue Energy and Crusoe announce partnership to develop 1.5 GW nuclear-powered AI datacenter campus at Port of Victoria, TX; gas bridge 2028, nuclear 2031. ([Blue Energy](https://blueenergy.co/blue-energy-and-crusoe-partner-to-develop-advanced-nuclear-powered-ai-data-center-project-in-port-of-victoria-texas/)) ([Data Center Dynamics](https://www.datacenterdynamics.com/en/news/crusoe-taps-blue-energy-to-supply-nuclear-power-for-up-to-15gw-data-center-in-port-of-victoria-texas/))
 - **2024-10:** Series A — $45M; Engine Ventures and At One Ventures lead. ([VC News Daily](https://www.vcnewsdaily.com/blue-energy/venture-capital-funding/xtcsftnkgn))
+- **2026-12-09:** **$110M TANEO funding** for Blue Energy Center – Port of Victoria (equipment and construction activities). ([Blue Energy](https://www.blueenergy.co/news/blue-energy-awarded-110-million-to-build-texas-first-new-nuclear-power-plant-in-40-years))
+- **2026-11-16:** NRC **accepts CPA Part 1** for Port of Victoria Unit 1 (BWRX-300); application ready for safety and environmental review. ([Blue Energy](https://www.blueenergy.co/news/nrc-accepts-blue-energys-construction-permit-application-for-texas-power-plant); [NRC project page](https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/advanced-reactor-app-proj/blue-energy-center-port-victoria-nuclear-unit-1))
+- **2026-09-15:** Files **CPA Part 1** with the NRC for the Victoria nuclear unit.
 - **2023:** Founded by Jake Jurewicz and Matt Slotkin; emerged from MIT Nuclear Science & Engineering.
-- **2026 Q2 (planned):** Construction begins at Port of Victoria site on non-nuclear infrastructure.
-- **2027 (planned):** NRC construction permit application filed.
-- **2028 (targeted):** Gas bridge power delivery to Crusoe campus.
-- **2031 (targeted):** Nuclear generation begins at Port of Victoria.
 
 ## Key People
 
@@ -98,7 +101,7 @@ Blue Energy's core insight is that nuclear plant cost and schedule overruns are 
 - **Background:** 30+ years of commercial and nuclear regulatory experience; supports NRC licensing activities; critical for navigating topical report approval and construction permit process
 - **Notes:** This kind of senior licensing expertise is a genuine differentiator for early-stage nuclear startups — NRC engagement requires deep institutional knowledge
 
-### People — Last Reviewed: 2026-03-25
+### People — Last Reviewed: 2026-12-30
 
 ## Supply Chain Position
 
@@ -137,7 +140,7 @@ Blue Energy sits at the **Nuclear Power Plant Developer/Owner-Operator** layer �
 - The specific shipyard partner has not been named; without a named, qualified fabricator, the 3-year timeline is aspirational
 - The 2031 nuclear generation target was announced in late 2024; a 7-year timeline to nuclear generation is less aggressive than the "3 years" headline suggests
 
-**Summary:** The construction resequencing approach is novel and NRC-approved — a legitimate regulatory achievement. The 3-year claim is the design-stage target for the nuclear portion once the gas bridge is operating; the full gas-to-nuclear timeline is ~7 years from now. The claim should be tracked against (1) fabricator announcement, (2) NRC construction permit application in 2027, and (3) actual construction start of nuclear components.
+**Summary:** The construction resequencing approach is novel and NRC-approved — a legitimate regulatory achievement. With CPA Part 1 accepted in November 2026, track (1) Part 2 submittal (~2027), (2) NRC safety decision (target FSER October 2027), (3) FID (2027), and (4) named shipyard/fab yard partner for Blue Block delivery.
 
 ### Claim: $5,000/kW cost vs. $13,000/kW traditional
 **Status:** Design-stage target; unverified; no reference plant exists
@@ -164,6 +167,8 @@ Blue Energy sits at the **Nuclear Power Plant Developer/Owner-Operator** layer �
 - [Blue Energy — Accelerating SMR Deployments — Nucleation Capital](https://nucleationcapital.com/blue-energy-accelerating-deployment-smrs)
 - [Blue Energy NRC Pre-Application Activities — U.S. NRC](https://www.nrc.gov/reactors/new-reactors/advanced/who-were-working-with/pre-application-activities/blue-energy)
 - [Victoria County Navigation District Partners with Blue Energy — Port of Victoria](https://www.portofvictoria.com/news-and-media/p/item/65061/victoria-navigation-district-partners-with-blue-energy-to-advance-small-modular-nuclear-power-project)
+- [NRC Accepts Construction Permit Application — Blue Energy (Nov 2026)](https://www.blueenergy.co/news/nrc-accepts-blue-energys-construction-permit-application-for-texas-power-plant)
+- [TANEO $110M Award — Blue Energy (Dec 2026)](https://www.blueenergy.co/news/blue-energy-awarded-110-million-to-build-texas-first-new-nuclear-power-plant-in-40-years)
 
 ## See Also
 

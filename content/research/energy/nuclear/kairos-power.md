@@ -1,16 +1,17 @@
 ---
 title: "Kairos Power"
 date: 2026-03-25
-lastmod: 2026-03-25
+lastmod: 2026-12-30
 draft: false
-description: "Alameda, CA fluoride salt-cooled high-temperature reactor (FHR) developer; founded 2016; Hermes low-power demonstration reactor at Oak Ridge TN under nuclear safety construction since May 2025 — first non-water-cooled reactor approved for US construction in 50+ years; Google/TVA PPA for Hermes 2 (50 MW, 2030); 500 MW total by 2035 target. Uses TRISO fuel in liquid fluoride salt coolant."
+description: "Alameda, CA KP-FHR developer; Hermes 1 test reactor under construction at Oak Ridge (completion now expected 2028 after NRC extended permit deadline to April 2029); Hermes 2 (50 MWe) broke ground April 2026; Oct 2026 $643M financing round and Samsung C&T EPC/investment partnership; Google/TVA PPA fleet target 500 MW by 2035."
 research_area: "energy/nuclear"
 source_urls:
   - "https://kairospower.com/"
   - "https://kairospower.com/external_updates/kairos-power-begins-nuclear-construction-of-hermes-demonstration-reactor/"
   - "https://kairospower.com/external_updates/google-kairos-power-tva-collaborate-to-meet-americas-growing-energy-needs"
   - "https://blog.google/outreach-initiatives/sustainability/google-first-advanced-nuclear-reactor-project-with-kairos-power-and-tennessee-valley-authority/"
-last_reviewed: 2026-08-27
+  - "https://www.kairospower.com/updates/kairos-power-and-samsung-c-t-agree-to-pursue-strategic-investment-and-collaboration-for-kp-fhr-deployment"
+last_reviewed: 2026-12-30
 stale_after_days: 90
 related:
   - "energy/nuclear/_index.md"
@@ -29,7 +30,7 @@ Kairos Power is an Alameda, California Gen IV nuclear developer founded in 2016.
 - **Founded:** 2016
 - **HQ:** Alameda, CA
 - **Type:** Private
-- **Key investors / grants:** ~$650M raised; DOE Advanced Reactor Demonstration Program (ARDP) award; private investors include Alphabet (Google), Breakthrough Energy Ventures
+- **Key investors / grants:** **$643M combined financing announced October 2026** ($368M private, $275M DOE); prior ~$650M+ raised; private investors include Alphabet (Google), Breakthrough Energy Ventures; **Samsung C&T** strategic investment up to **$100M** (cash plus in-kind engineering) for Hermes 2 and future KP-FHR builds
 - **Reactor design:** KP-FHR — Fluoride salt-cooled High-temperature Reactor
 - **Fuel type:** TRISO (Tri-structural ISOtropic) fuel pebbles — ceramic-coated uranium fuel particles embedded in graphite pebbles; manufactured by BWXT
 - **Coolant:** Liquid fluoride salt (flibe — lithium-beryllium fluoride); not water; operates at atmospheric pressure
@@ -56,6 +57,7 @@ Kairos Power is an Alameda, California Gen IV nuclear developer founded in 2016.
 
 ## Notable Developments
 
+- **2026-10:** **$643M financing** ($368M private, $275M DOE) to advance Hermes 2; **Samsung C&T** joins integrated EPC team with investment up to $100M (term sheet signed September 2026). ([Kairos — Samsung C&T collaboration](https://www.kairospower.com/updates/kairos-power-and-samsung-c-t-agree-to-pursue-strategic-investment-and-collaboration-for-kp-fhr-deployment); [CEO letter](https://www.kairospower.com/updates/the-path-to-deployment))
 - **2026-08-18:** Launches **NuCAMP** — the Nuclear Center for Advanced Manufacturing and Precast — with ORNL, UT-Knoxville, Roane State CC, Chattanooga State CC and industry partners including **Samsung C&T** and **Barnard Construction**. First-year focus: precast concrete for nuclear structures and electron-beam welding; adds two UTK master's programmes and community-college training. ([teknovation](https://www.teknovation.biz/kairos-power-launches-nucamp/); [WATE](https://www.wate.com/news/top-stories/creating-a-blueprint-kairos-power-ornl-to-train-workers-for-nuclear-renaissance/))
 - **2026-06-01:** ANS feature on Kairos's construction approach — Hermes (35 MWt) expected operational **2028**; Hermes 2 (50 MWe) construction began April 2026, targeted completion 2030. ([ANS](https://www.ans.org/news/2026-06-01/article-8048/breaking-ground-on-a-new-approach-to-construction/))
 - **2026-04-22:** ⚑ **NRC extends the Hermes 1 latest construction-completion date from Dec 31, 2026 to April 30, 2029** — a 28-month extension. ([WNN](https://world-nuclear-news.org/articles/regulator-extends-hermes-1-reactor-construction-deadline); [Federal Register](https://www.federalregister.gov/documents/2026/05/18/2026-09880/in-the-matter-of-kairos-power-llc-hermes-test-reactor-extension-of-latest-date-for-completion-of))
@@ -80,7 +82,7 @@ Kairos Power is an Alameda, California Gen IV nuclear developer founded in 2016.
 - **LinkedIn:** Search "Mike Laufer Kairos Power"
 - **Background:** Nuclear engineering background; CEO of Kairos since founding; leads regulatory strategy and commercialization
 
-### People — Last Reviewed: 2026-03-25
+### People — Last Reviewed: 2026-12-30
 
 ## Supply Chain Position
 

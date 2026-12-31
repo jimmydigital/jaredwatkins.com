@@ -1,16 +1,16 @@
 ---
 title: "X-energy"
 date: 2026-03-25
-lastmod: 2026-03-25
+lastmod: 2026-12-30
 draft: false
-description: "Rockville, MD pebble-bed HTGR developer; Xe-100 produces 80 MWe per reactor (320 MW for 4-pack); NRC construction permit application docketed May 2025 for Dow Seadrift TX (first industrial-site advanced nuclear in North America); Amazon anchor investor ($500M Series C-1, Oct 2024); $700M Series D (Nov 2025); TRISO-X subsidiary building HALEU fuel fab facility in Oak Ridge TN; commercial target 2030."
+description: "Rockville, MD Xe-100 pebble-bed HTGR developer (Nasdaq: XE); NRC issued construction permit CPAR-3 Nov 9, 2026 for Dow/Long Mott 320 MWe Seadrift TX project (first HTGR permit in ~60 years); Dow FID still pending (~2027); TRISO-X TX-1 fuel plant in interior build-out; Amazon anchor investor."
 research_area: "energy/nuclear"
 source_urls:
   - "https://x-energy.com/"
   - "https://x-energy.com/seadrift"
   - "https://x-energy.com/media/news-releases/nrc-publishes-18-month-review-schedule-for-xe-100-construction-permit-application"
   - "https://investors.dow.com/en/news/news-details/2025/Dow-and-X-energy-Submit-Construction-Permit-Application-to-the-U-S--Nuclear-Regulatory-Commission-for-Proposed-Advanced-Nuclear-Project-in-Texas/default.aspx"
-last_reviewed: 2026-08-27
+last_reviewed: 2026-12-30
 stale_after_days: 90
 related:
   - "energy/nuclear/_index.md"
@@ -46,10 +46,10 @@ X-energy is a Rockville, Maryland advanced nuclear company founded by Kam Ghaffa
   - Partner: Dow Chemical (wholly-owned subsidiary Long Mott Energy LLC is applicant)
   - Site: Dow's UCC Seadrift chemical complex, Texas Gulf Coast
   - Configuration: 4 × Xe-100 = 320 MWe
-  - NRC application: Construction permit application tendered **March 31, 2025**; docketed **May 12, 2025**; draft safety evaluation Feb 2026; **EA/FONSI issued May 18, 2026**; Advanced Safety Evaluation targeted Aug 2026; **Final Safety Evaluation expected November 2026**; mandatory hearing and permit decision **TBD**
-  - Company/trade guidance points to a construction permit in **Q1–H1 2027** — note this is an expectation, not an NRC commitment, since the FSER is not due until November 2026 and no hearing is scheduled
+  - NRC licensing: CPA tendered **March 31, 2025**; docketed **May 12, 2025**; **EA/FONSI May 18, 2026**; **852-page FSER issued October 30, 2026**; **Construction Permit CPAR-3 issued November 9, 2026** to Long Mott Energy LLC — NRC's first HTGR permit in nearly six decades and third advanced-reactor construction permit in 2026. Permit authorizes construction, **not operation** (operating license still required)
+  - **Dow has not made a final investment decision**; preliminary investment decision expected **~2027**; permit receipt does not commit Dow to full-scale nuclear construction ([Dow press release](https://corporate.dow.com/en-us/news/press-releases/dows-long-mott-generating-station-receives-nrc-construction-permit.html))
   - First industrial-site advanced nuclear deployment in North America
-  - Commercial operation target: **~2030**
+  - First power targeted **early 2030s** pending Dow capital decisions and remaining fuel/materials qualification work flagged in the FSER/ACRS reviews
 - **Fuel facility — TRISO-X TX-1:**
   - Location: Oak Ridge, TN
   - Status (Aug 24, 2026): advanced to **interior build-out** as vertical construction nears completion; installing fuel-fabrication and process equipment; adjacent graphite matrix powder building underway. **214,000 sq ft**; design capacity **700,000 TRISO-X pebbles/yr (5 MTU)**, enough for up to 11 Xe-100s. Holds a **40-year NRC special nuclear material licence** — the first NRC Category 2 fuel facility licence to process HALEU. GC: Clark Construction. **No production start date given**
@@ -75,6 +75,8 @@ X-energy is a Rockville, Maryland advanced nuclear company founded by Kam Ghaffa
 
 ## Notable Developments
 
+- **2026-11-09:** NRC issues **Construction Permit CPAR-3** for Long Mott Generating Station (4 × Xe-100 at Dow Seadrift) — completed 18-month review on schedule; FSER issued October 30. ([X-energy](https://x-energy.com/news/dow-x-energy-proposed-smr-project-receives-historic-construction-permit-for-nuclear-powered-industrial-site/); [NRC bulletin](https://content.govdelivery.com/accounts/USNRC/bulletins/4323d99); [POWER analysis](https://www.powermag.com/landmark-nrc-construction-permit-ushers-in-next-phase-for-dows-xe-100-htgr-nuclear-project/))
+- **2026-10-30:** NRC issues **Final Safety Evaluation Report** for Seadrift construction permit (ahead of November target).
 - **2026-08-24:** TRISO-X TX-1 advances to interior build-out; fuel fabrication and process equipment installation begins. ([GlobeNewswire](https://www.globenewswire.com/news-release/2026/08/24/3349609/0/en/triso-x-advances-to-next-phase-of-construction-for-tx-1-fuel-fabrication-facility.html))
 - **2026-08-13:** Q2 2026 results — revenue and grant income $54.6M (+154% YoY), $1.9B total liquidity, 144-reactor / ~11.5 GW pipeline; DOE ARDP support increased by up to $1B to ~$2.115B total. ([GlobeNewswire](https://www.globenewswire.com/news-release/2026/08/13/3344306/0/en/x-energy-reports-second-quarter-2026-results.html); [ANS](https://www.ans.org/news/article-8297/xenergy-terrapower-share-updates-on-advanced-reactor-projects/))
 - **2026-08-06:** **Centrus Energy long-term LEU and HALEU supply agreement**, production at the American Centrifuge Plant, Piketon OH, including prepayments from X-energy. Quantities, duration and value not disclosed. ([Centrus](https://www.centrusenergy.com/news/centrus-energy-signs-leu-and-haleu-supply-agreement-with-x-energy/))
@@ -104,7 +106,7 @@ X-energy is a Rockville, Maryland advanced nuclear company founded by Kam Ghaffa
 - **Role:** CEO
 - **Background:** Former Deputy Secretary of Energy under President George W. Bush (2005–2008); long career in energy policy and nuclear advocacy; brings deep DOE and regulatory relationships
 
-### People — Last Reviewed: 2026-03-25
+### People — Last Reviewed: 2026-12-30
 
 ## Supply Chain Position
 
@@ -133,14 +135,14 @@ X-energy is a Rockville, Maryland advanced nuclear company founded by Kam Ghaffa
 
 **Summary:** Accurate; the industrial process heat application is genuine and differentiated
 
-### Claim: NRC 18-month review schedule
-**Status:** Published by NRC — verifiable
+### Claim: NRC **18-month review schedule** held for Seadrift
+**Status:** **Verified** — construction permit issued **November 9, 2026** (~18 months after May 2025 docketing); FSER completed **October 30, 2026**, one month early
 
-**Supporting:** NRC published the 18-month schedule after docketing the application in May 2025; 18-month review is the NRC's standard timeline for construction permit applications; the schedule is NRC's commitment, not X-energy's claim
+**Supporting:** NRC bulletin states staff finished the safety evaluation ahead of schedule; first HTGR construction permit in nearly 60 years
 
-**Refuting / questioning:** NRC review schedules frequently slip when the application has information deficiencies requiring requests for additional information (RAIs); NRC issued extensive RAIs for NuScale's and other first-of-kind applications; Xe-100 HTGR technology is novel to the NRC
+**Refuting / questioning:** Construction permit leaves **fuel performance under limiting accidents**, **graphite/metallic component qualification**, and **mechanistic source term** work for the operating-license stage (ACRS October 2026 letter); **Dow FID** and board approval still gate actual heavy construction spend
 
-**Summary:** The 18-month schedule is NRC's published commitment, not a company claim. Track RAI issuance and response timelines as the leading indicator of whether the schedule will hold.
+**Summary:** Regulatory schedule claim **validated** for the construction-permit stage. Remaining risk shifts to **operating-license technical closure** and **customer capital commitment**, not NRC docketing delay.
 
 ### Claim: Commercial operation ~2030 at Seadrift
 **Status:** Consistent with 18-month NRC review (ending ~late 2026/early 2027) followed by construction; aggressive but not impossible
@@ -160,6 +162,8 @@ X-energy is a Rockville, Maryland advanced nuclear company founded by Kam Ghaffa
 - [Dow and X-energy Submit NRC Application — Dow IR (Mar 2025)](https://investors.dow.com/en/news/news-details/2025/Dow-and-X-energy-Submit-Construction-Permit-Application-to-the-U-S--Nuclear-Regulatory-Commission-for-Proposed-Advanced-Nuclear-Project-in-Texas/default.aspx)
 - [NRC Dockets Dow/X-energy SMR — ANS Nuclear Newswire (May 2025)](https://www.ans.org/news/2025-05-15/article-7026/nrc-dockets-construction-permit-for-dow-xenergy-smr/)
 - [X-energy $700M Series D — Neutron Bytes (Nov 2025)](https://neutronbytes.com/2025/11/30/x-energy-leaps-ahead-with-700m-in-series-d-funding/)
+- [Seadrift Construction Permit — X-energy (Nov 2026)](https://x-energy.com/news/dow-x-energy-proposed-smr-project-receives-historic-construction-permit-for-nuclear-powered-industrial-site/)
+- [NRC HTGR Construction Permit Bulletin (Nov 2026)](https://content.govdelivery.com/accounts/USNRC/bulletins/4323d99)
 
 ## See Also
 
