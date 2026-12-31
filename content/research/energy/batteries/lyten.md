@@ -1,9 +1,9 @@
 ---
 title: "Lyten"
 date: 2026-03-23
-lastmod: 2026-10-20
+lastmod: 2026-12-31
 draft: false
-description: "San Jose startup commercializing 3D Graphene lithium-sulfur batteries; completed its Northvolt Sweden acquisition on 2026-02-27, agreed to buy the Revolt recycling plant (March 2026) and has begun test work at Skellefteå, with customer cells now expected Q1 2027; Heide pending."
+description: "San Jose company building Li-S cells and acquiring Northvolt sites; Sweden and Gdańsk operating, Skellefteå test work ahead of Q1 2027 customer cells, definitive agreement for Northvolt Drei (Heide) signed Dec 2026, Revolt recycling deal still unclosed."
 research_area: "energy/batteries"
 source_urls:
   - "https://lyten.com/technology/lithium-sulfur/"
@@ -11,12 +11,12 @@ source_urls:
   - "https://electrek.co/2026/02/27/lyten-completes-takeover-of-northvolt-battery-sites-in-sweden/"
   - "https://lyten.com/2025/07/01/lyten-acquires-europes-largest-battery-energy-storage-systems-manufacturing-operation-from-northvolt/"
   - "https://cleantechnica.com/2025/08/07/us-startup-lyten-is-still-determined-to-make-a-lithium-sulfur-ev-battery-happen/"
+  - "https://lyten.com/2026/12/21/lyten-signs-definitive-agreement-to-acquire-northvolt-drei-assets-in-germany/"
   - "https://lyten.com/2026/03/20/lyten-to-establish-a-lyten-industrial-hub-in-poland/"
   - "https://lyten.com/2026/03/13/lyten-to-acquire-northvolt-revolt-battery-recycling-plant/"
-  - "https://news.cision.com/lyten/ListItems"
   - "https://www.norran.se/english/engelska/artikel/inside-lytens-restart-of-northvolts-former-battery-factory/l78ongxj"
-  - "https://en.wikipedia.org/wiki/Lyten"
-last_reviewed: 2026-10-20
+  - "https://lyten.com/"
+last_reviewed: 2026-12-31
 stale_after_days: 90
 related:
   - "energy/batteries/solid-state-batteries.md"
@@ -27,7 +27,7 @@ related:
 
 ## Summary
 
-Lyten is a San Jose, California company commercializing 3D Graphene as the cathode scaffold for lithium-sulfur (Li-S) batteries, a chemistry that avoids nickel, cobalt and graphite. Its near-term business has shifted toward acquired manufacturing: on 2026-02-27 it completed the purchase of Northvolt's Ett and Ett Expansion plants in Skellefteå and the Labs R&D centre in Västerås, with 16 GWh of existing capacity, to make conventional NMC lithium-ion cells while Li-S is industrialized. It has also bought Northvolt's Dwa storage plant in Gdańsk, and its Heide, Germany acquisition was still pending. It reports raising more than $625M in equity.
+Lyten is a San Jose, California company commercializing 3D Graphene for lithium-sulfur (Li-S) batteries and, through Northvolt asset purchases, large-scale lithium-ion and BESS manufacturing in Europe. It positions itself as a "powered land" platform (colocated batteries, storage and AI data-center infrastructure). On 18 December 2026 it signed a definitive purchase agreement for Northvolt Drei near Heide, Germany (110-hectare site, closing expected first half of 2027). Sweden manufacturing restart continues at Skellefteå with customer cells now expected in Q1 2027; the Revolt recycling plant binding agreement from March 2026 had not posted a closing announcement as of this review.
 
 ## Key Facts
 
@@ -39,9 +39,9 @@ Lyten is a San Jose, California company commercializing 3D Graphene as the catho
 - **Company claims:** ~2× energy density vs lithium-ion (earlier "up to 3×" was a long-term target); up to 50% lighter than NMC and 75% lighter than LFP at equal energy ([Lyten](https://lyten.com/technology/lithium-sulfur/))
 - **Northvolt Sweden acquisition (completed 2026-02-27):** Northvolt Ett and Ett Expansion (Skellefteå) and Northvolt Labs (Västerås); 16 GWh existing manufacturing capacity; more than 160 hectares; Ett to make NMC cells for storage, automotive and mobility, with cell sales to the Gdańsk plant were expected in the second half of 2026 (February release) ([Lyten](https://lyten.com/2026/02/26/lyten-completes-acquisition-of-northvolt-sweden/))
 - **Data centers:** EdgeConneX plans to acquire a Skellefteå site from Lyten that could scale to a campus of up to 1 GW
-- **Heide, Germany:** acquisition of Northvolt assets "progressing", not closed as of the Feb 2026 release
+- **Heide, Germany (Northvolt Drei):** definitive purchase agreement signed 18 December 2026; 110-hectare site and adjoining land; German FDI clearance obtained; closing expected H1 2027 ([Lyten](https://lyten.com/2026/12/21/lyten-signs-definitive-agreement-to-acquire-northvolt-drei-assets-in-germany/))
 - **Gdańsk:** Northvolt Dwa storage plant (25,000 m²) acquisition announced July 2025 and completed 2025-10-16
-- **Revolt recycling (Skellefteå):** binding agreement 2026-03-13 for 8,500 t per year capacity; closing unconfirmed
+- **Revolt recycling (Skellefteå):** binding agreement 2026-03-13 for 8,500 t per year capacity; company expected Q2 2026 closing — no closing press release on lyten.com as of December 2026 (status uncertain)
 - **Skellefteå status (Sep 2026):** test work under way; customer cells expected Q1 2027 ([Norran](https://www.norran.se/english/engelska/artikel/inside-lytens-restart-of-northvolts-former-battery-factory/l78ongxj))
 - **Reno gigafactory:** announced October 2024 (over $1B, 10 GWh per year target per Wikipedia); no construction status found
 - **Hiring:** plans 600+ additional employees over 12 months (company statement)
@@ -59,6 +59,7 @@ The automotive application is the hardest and longest-horizon target. Cycle life
 
 ## Notable Developments
 
+- **2026-12-18:** Signs definitive agreement to acquire Northvolt Drei assets near Heide, Germany; plans Lyten Industrial Hub with battery systems manufacturing, other industrial tenants and AI data-center infrastructure; 1,000+ jobs cited; close expected H1 2027. ([Lyten](https://lyten.com/2026/12/21/lyten-signs-definitive-agreement-to-acquire-northvolt-drei-assets-in-germany/))
 - **2026-09-06:** Norran reports test work has started in the former Northvolt factory in Skellefteå (site visit 1 September); Lyten Sweden CEO Matthias Arleth says many customers are interested, none named; customer cells are expected in Q1 2027, later than the second-half 2026 timing given in February. ([Norran](https://www.norran.se/english/engelska/artikel/inside-lytens-restart-of-northvolts-former-battery-factory/l78ongxj))
 - **2026-03-13:** Binding agreement to acquire Northvolt Revolt Ett, a battery recycling site in Skellefteå (8,500 t per year installed capacity; equity-funded; terms undisclosed; closing expected Q2 2026, closing not confirmed in sources reviewed). ([Lyten](https://lyten.com/2026/03/13/lyten-to-acquire-northvolt-revolt-battery-recycling-plant/))
 - **2025-10-16:** Acquisition of Northvolt Dwa (Gdańsk) completed; production restarting with sales targeted before year-end. **2025-09-04:** New European leadership named. ([Lyten releases](https://news.cision.com/lyten/ListItems))
@@ -97,7 +98,7 @@ The automotive application is the hardest and longest-horizon target. Cycle life
 
 Executive roles are as of the previous review and were not re-verified.
 
-### People — Last Reviewed: 2026-10-20
+### People — Last Reviewed: 2026-12-30
 
 ## Supply Chain Position
 
@@ -129,6 +130,8 @@ Lyten now spans several layers. It makes 3D Graphene (an **Active Material**) fr
 
 ## Sources
 
+- [Lyten Signs Definitive Agreement to Acquire Northvolt Drei — Lyten (Dec 2026)](https://lyten.com/2026/12/21/lyten-signs-definitive-agreement-to-acquire-northvolt-drei-assets-in-germany/)
+- [Lyten — company website](https://lyten.com/)
 - [Lyten to Acquire Northvolt Revolt Battery Recycling Plant — Lyten (Mar 2026)](https://lyten.com/2026/03/13/lyten-to-acquire-northvolt-revolt-battery-recycling-plant/)
 - [Lyten press releases — Cision](https://news.cision.com/lyten/ListItems)
 - [First look inside Lyten's restart of Northvolt's former factory — Norran (Sep 2026)](https://www.norran.se/english/engelska/artikel/inside-lytens-restart-of-northvolts-former-battery-factory/l78ongxj)

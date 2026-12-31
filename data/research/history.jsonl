@@ -70,3 +70,15 @@
 {"date": "2026-11-14", "event": "modified", "path": "changelog/index.md", "lastmod": "2026-11-14", "hash": "91e364585d381bd4"}
 {"date": "2026-11-14", "event": "modified", "path": "relocation/_index.md", "lastmod": "2026-11-14", "hash": "01f620ea5458a575"}
 {"date": "2026-11-14", "event": "added", "path": "relocation/tacoma-wa.md", "hash": "a6cd1c2dc799d971"}
+{"date": "2026-12-31", "event": "modified", "path": "changelog/index.md", "lastmod": "2026-12-31", "hash": "b1d8a1a0c53151b2"}
+{"date": "2026-12-31", "event": "reviewed", "path": "changelog/index.md", "last_reviewed": "2026-12-31", "previous": "2026-10-21"}
+{"date": "2026-12-31", "event": "modified", "path": "energy/batteries/adden-energy.md", "lastmod": "2026-12-31", "hash": "e1b77f40716543ed"}
+{"date": "2026-12-31", "event": "reviewed", "path": "energy/batteries/adden-energy.md", "last_reviewed": "2026-12-31", "previous": "2026-10-20"}
+{"date": "2026-12-31", "event": "modified", "path": "energy/batteries/donut-lab.md", "lastmod": "2026-12-31", "hash": "47ed85d3963be2d4"}
+{"date": "2026-12-31", "event": "reviewed", "path": "energy/batteries/donut-lab.md", "last_reviewed": "2026-12-31", "previous": "2026-10-20"}
+{"date": "2026-12-31", "event": "modified", "path": "energy/batteries/factorial-energy.md", "lastmod": "2026-12-31", "hash": "530974522abd56cf"}
+{"date": "2026-12-31", "event": "reviewed", "path": "energy/batteries/factorial-energy.md", "last_reviewed": "2026-12-31", "previous": "2026-10-20"}
+{"date": "2026-12-31", "event": "modified", "path": "energy/batteries/idemitsu-solid-state.md", "lastmod": "2026-12-31", "hash": "5c36bef2d7157e05"}
+{"date": "2026-12-31", "event": "reviewed", "path": "energy/batteries/idemitsu-solid-state.md", "last_reviewed": "2026-12-31", "previous": "2026-10-20"}
+{"date": "2026-12-31", "event": "modified", "path": "energy/batteries/lyten.md", "lastmod": "2026-12-31", "hash": "676764fd71e91ea1"}
+{"date": "2026-12-31", "event": "reviewed", "path": "energy/batteries/lyten.md", "last_reviewed": "2026-12-31", "previous": "2026-10-20"}

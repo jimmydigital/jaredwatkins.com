@@ -1,20 +1,19 @@
 ---
 title: "Factorial Energy"
 date: 2026-03-23
-lastmod: 2026-10-20
+lastmod: 2026-12-31
 draft: false
 description: "Cambridge, MA solid-state battery developer (Nasdaq: FAC since June 2026) with two platforms: FEST® semi-solid (375 Wh/kg, Stellantis-verified lab cells) and Solstice™ all-solid-state (Mercedes-Benz partner); expanding into drones and robotics."
 research_area: "energy/batteries"
 source_urls:
+  - "https://ir.factorialenergy.com/news-releases/news-release-details/factorial-announces-third-quarter-2026-results-begins-generating"
+  - "https://www.sec.gov/Archives/edgar/data/2049662/000162828026072699/factorialq32026sharehold.htm"
   - "https://www.stellantis.com/en/news/press-releases/2025/april/stellantis-and-factorial-energy-reach-key-milestone-in-solid-state-battery-development"
   - "https://electrek.co/2026/02/05/solid-state-ev-batteries-hit-milestone-in-the-us/"
   - "https://electrek.co/2026/06/08/solid-state-ev-battery-maker-joins-nasdaq-after-745-mi-range-test/"
-  - "https://www.nasdaq.com/press-release/factorial-welcomes-shareholders-letter-detailing-decade-solid-state-battery"
-  - "https://www.sec.gov/Archives/edgar/data/0002049662/000162828026055695/fac-08112026xexx991.htm"
   - "https://www.businesswire.com/news/home/20260310039385/en/Factorial-Drives-Solid-State-Battery-Expansion-to-Drones-and-Robotics-with-IQT-and-Strategic-Partners"
-  - "https://www.electrive.com/2026/02/16/karma-automotive-validates-solid-state-battery-cells-from-factorial/"
   - "https://www.businesswire.com/news/home/20260226118999/en/Factorial-and-Philenergy-Sign-MOU-to-Accelerate-All-Solid-State-Battery-Manufacturing"
-last_reviewed: 2026-10-20
+last_reviewed: 2026-12-31
 stale_after_days: 90
 related:
   - "energy/batteries/solid-state-batteries.md"
@@ -24,7 +23,7 @@ related:
 
 ## Summary
 
-Factorial Energy is a Cambridge, Massachusetts-based solid-state battery developer with two platforms: **FEST®**, a semi-solid hybrid-electrolyte platform whose 77 Ah cells Stellantis verified in lab testing at 375 Wh/kg, and **Solstice™**, an all-solid-state platform developed with Mercedes-Benz using a dry cathode process. It began trading on Nasdaq (FAC) on 8 June 2026 after a merger with the SPAC Cartesian Growth Corp III, and reported its first quarterly results as a public company on 11 August 2026. Named backers and partners include IQT, Mercedes-Benz, Stellantis, Hyundai and Kia; it is also pursuing drones, aerospace and robotics.
+Factorial Energy is a Cambridge, Massachusetts-based solid-state battery developer with two platforms: **FEST®**, a semi-solid hybrid-electrolyte platform whose 77 Ah cells Stellantis verified in lab testing at 375 Wh/kg, and **Solstice™**, an all-solid-state platform developed with Mercedes-Benz using a dry cathode process. It trades on Nasdaq (FAC) and on 10 November 2026 reported Q3 2026 results including its first commercial revenue (about $26,000) from an aerospace customer and 450 Wh/kg on aerospace program cells, ahead of a year-end target. Named backers and partners include IQT, Mercedes-Benz, Stellantis, Hyundai and Kia.
 
 ## Key Facts
 
@@ -35,6 +34,8 @@ Factorial Energy is a Cambridge, Massachusetts-based solid-state battery develop
 - **Verified FEST® cell data (Stellantis, April 2025):** 77 Ah, 375 Wh/kg, 15% to over 90% charge in 18 minutes at room temperature, operation from −30°C to 45°C, over 600 cycles progressing toward automotive qualification ([Stellantis](https://www.stellantis.com/en/news/press-releases/2025/april/stellantis-and-factorial-energy-reach-key-milestone-in-solid-state-battery-development))
 - **Vehicle demonstrations:** a lightly modified Mercedes-Benz EQS reportedly drove over 1,200 km (745 miles) on one charge in September 2025; FEST® integrated into a Dodge Charger Daytona demonstration vehicle with Stellantis ([Nasdaq](https://www.nasdaq.com/press-release/factorial-welcomes-shareholders-letter-detailing-decade-solid-state-battery), [SEC](https://www.sec.gov/Archives/edgar/data/0002049662/000162828026055695/fac-08112026xexx991.htm))
 - **Manufacturing:** company says FEST® is compatible with up to 80% of existing lithium-ion manufacturing equipment ([Electrek](https://electrek.co/2026/02/05/solid-state-ev-batteries-hit-milestone-in-the-us/)); Philenergy (KOSDAQ-listed equipment maker) MOU for Solstice™ scale-up ([BusinessWire](https://www.businesswire.com/news/home/20260226118999/en/Factorial-and-Philenergy-Sign-MOU-to-Accelerate-All-Solid-State-Battery-Manufacturing))
+- **Q3 2026 financials (period ended 30 Sep 2026):** revenue about $26,000; gross loss $1.8M (mainly inventory write-down); cash about $95.4M; GAAP net income $8.8M for the quarter (driven by non-cash warrant gain); nine-month GAAP net loss $11.1M ([SEC shareholder letter](https://www.sec.gov/Archives/edgar/data/2049662/000162828026072699/factorialq32026sharehold.htm))
+- **Aerospace cells:** 450 Wh/kg achieved as of November 2026 shareholder letter (company); FEST® line expansion on track for end of 2027, Solstice™ line for end of 2028
 - **Key partners:** Mercedes-Benz, Stellantis, Hyundai, Kia, IQT, Karma Automotive, POSCO Future M, Philenergy
 
 ## What It Is / How It Works
@@ -49,7 +50,8 @@ In March 2026 Factorial announced strategic investments from IQT, which supports
 
 ## Notable Developments
 
-- **2026-08-11:** Factorial reports Q2 2026 results and holds its first earnings call as a public company; detailed figures are in a shareholder letter on its investor site, which this review did not retrieve. ([SEC](https://www.sec.gov/Archives/edgar/data/0002049662/000162828026055695/fac-08112026xexx991.htm))
+- **2026-11-10:** Q3 2026 results: first commercial revenue (aerospace); aerospace cells reach 450 Wh/kg; cash about $95.4M; full-year non-GAAP opex guidance cut to $36–38M. ([IR release](https://ir.factorialenergy.com/news-releases/news-release-details/factorial-announces-third-quarter-2026-results-begins-generating), [SEC letter](https://www.sec.gov/Archives/edgar/data/2049662/000162828026072699/factorialq32026sharehold.htm))
+- **2026-08-11:** Factorial reports Q2 2026 results and holds its first earnings call as a public company. ([SEC](https://www.sec.gov/Archives/edgar/data/0002049662/000162828026055695/fac-08112026xexx991.htm))
 - **2026-06-30:** Shareholder letter published, recapping FEST® and Solstice™, Mercedes-Benz and Stellantis milestones, and target markets of aerospace, energy storage and mobility. ([Nasdaq](https://www.nasdaq.com/press-release/factorial-welcomes-shareholders-letter-detailing-decade-solid-state-battery))
 - **2026-06-08:** Begins trading on Nasdaq (FAC) after merging with Cartesian Growth Corp III. ([Electrek](https://electrek.co/2026/06/08/solid-state-ev-battery-maker-joins-nasdaq-after-745-mi-range-test/))
 - **2026-03-10:** Announces strategic investments from IQT and POSCO Future M to expand into drones, UAVs and mobile robotics. ([BusinessWire](https://www.businesswire.com/news/home/20260310039385/en/Factorial-Drives-Solid-State-Battery-Expansion-to-Drones-and-Robotics-with-IQT-and-Strategic-Partners))
@@ -81,7 +83,7 @@ In March 2026 Factorial announced strategic investments from IQT, which supports
 - **Notes:** **⚑ Shared background:** Both Siyu Huang and Alex Yu completed work at Uppsala University and earned PhDs in chemistry from Cornell before co-founding the company together.
 
 
-### People — Last Reviewed: 2026-10-20
+### People — Last Reviewed: 2026-12-30
 
 ## Supply Chain Position
 
@@ -127,6 +129,20 @@ Factorial operates at the **Cell Manufacturing** layer. Upstream, [POSCO Future 
 
 ---
 
+### Claim: 450 Wh/kg on aerospace program cells (November 2026)
+**Status:** Unverified (company shareholder letter)
+
+**Supporting sources:**
+- [Q3 2026 IR release](https://ir.factorialenergy.com/news-releases/news-release-details/factorial-announces-third-quarter-2026-results-begins-generating) — states the 450 Wh/kg year-end target was achieved early
+- [SEC Q3 shareholder letter](https://www.sec.gov/Archives/edgar/data/2049662/000162828026072699/factorialq32026sharehold.htm) — describes lithium-metal aerospace cells and comparison to prior flight-record cells
+
+**Refuting / questioning sources:**
+- No independent lab report cited in the shareholder letter excerpt reviewed
+
+**Summary:** Company milestone on a defined aerospace cell program; treat as self-reported until third-party data is published.
+
+---
+
 ### Claim: Up to 80% compatibility with existing Li-ion manufacturing equipment
 **Status:** Unverified
 
@@ -140,6 +156,8 @@ Factorial operates at the **Cell Manufacturing** layer. Upstream, [POSCO Future 
 
 ## Sources
 
+- [Factorial Announces Q3 2026 Results — IR (Nov 2026)](https://ir.factorialenergy.com/news-releases/news-release-details/factorial-announces-third-quarter-2026-results-begins-generating)
+- [Q3 2026 shareholder letter — SEC](https://www.sec.gov/Archives/edgar/data/2049662/000162828026072699/factorialq32026sharehold.htm)
 - [Stellantis and Factorial Energy Reach Key Milestone — Stellantis (Apr 2025)](https://www.stellantis.com/en/news/press-releases/2025/april/stellantis-and-factorial-energy-reach-key-milestone-in-solid-state-battery-development)
 - [Solid-state EV batteries hit a milestone in the US — Electrek (Feb 2026)](https://electrek.co/2026/02/05/solid-state-ev-batteries-hit-milestone-in-the-us/)
 - [Solid-state EV battery maker joins Nasdaq after 745-mile range test — Electrek (Jun 2026)](https://electrek.co/2026/06/08/solid-state-ev-battery-maker-joins-nasdaq-after-745-mi-range-test/)

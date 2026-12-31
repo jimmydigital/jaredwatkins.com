@@ -1,19 +1,18 @@
 ---
 title: "Idemitsu Kosan — Solid-State Electrolyte Program"
 date: 2026-03-23
-lastmod: 2026-10-20
+lastmod: 2026-12-31
 draft: false
-description: "Japanese oil major developing lithium sulfide and sulfide solid electrolyte production in partnership with Toyota; ¥21.3B lithium sulfide plant due June 2027; Chiba solid electrolyte pilot plant under construction since January 2026."
+description: "Japanese oil major developing lithium sulfide and sulfide solid electrolyte production with Toyota; final investment decision on Chiba large pilot plant January 2026; pole-raising May 2026; Li₂S plant still due June 2027."
 research_area: "energy/batteries"
 source_urls:
+  - "https://www.idemitsu.com/jp/news/2025/260129_en.pdf"
+  - "https://www.idemitsu.com/jp/news/2026/260520_en.pdf"
+  - "https://www.reuters.com/world/asia-pacific/idemitsu-build-pilot-solid-electrolyte-plant-toyotas-evs-2026-01-29/"
   - "https://global.toyota/en/newsroom/corporate/39865919.html"
-  - "https://electrek.co/2026/02/09/big-oil-is-betting-big-on-toyota-to-win-the-solid-state-battery-race/"
-  - "https://battery-news.de/en/2026/02/03/idemitsu-starts-construction-of-pilot-plant-for-solid-electrolytes/"
   - "https://www.electrive.com/2025/03/01/idemitsu-kosan-builds-plant-for-lithium-sulphide/"
-  - "https://battery-news.de/en/2025/03/05/idemitsu-to-build-lithium-sulfide-plant-for-solid-state-batteries/"
   - "https://electrek.co/2025/10/08/toyota-aims-to-launch-worlds-first-all-solid-state-ev-batteries/"
-  - "https://battery-tech.net/battery-markets-news/idemitsu-kosan-opens-new-solid-electrolyte-pilot-plant/"
-last_reviewed: 2026-10-20
+last_reviewed: 2026-12-31
 stale_after_days: 90
 related:
   - "energy/batteries/solid-state-batteries.md"
@@ -24,16 +23,16 @@ related:
 
 ## Summary
 
-Idemitsu Kosan is a Japanese petroleum and chemicals company that has researched sulfide solid electrolytes since the mid-1990s and is Toyota's partner in mass-producing them. It is building a lithium sulfide (Li₂S) plant at its Chiba Complex for about ¥21.3 billion, due in June 2027, and began construction of a larger solid electrolyte pilot plant in January 2026. Whether Toyota reaches its 2027–2028 all-solid-state EV target depends in part on Idemitsu's materials scale-up.
+Idemitsu Kosan is a Japanese petroleum and chemicals company that has researched sulfide solid electrolytes since the mid-1990s and is Toyota's partner in mass-producing them. On 29 January 2026 it took final investment decision on a large solid-electrolyte pilot plant at its Chiba Complex (several hundred tonnes per year, completion targeted in 2027), with Chiyoda Corporation as EPC contractor. A separate lithium sulfide (Li₂S) plant at Chiba remains on track for June 2027. Whether Toyota reaches its 2027–2028 all-solid-state EV target depends in part on Idemitsu hitting these construction milestones.
 
 ## Key Facts
 
 - **Type:** Public Japanese petroleum and chemicals company (pivoting part of its business to battery materials)
-- **Solid electrolyte R&D history:** Idemitsu researched all-solid-state battery elemental technologies from 2001; CEO Shunichi Kito says it discovered the usefulness of sulfur components in the mid-1990s; Toyota says Idemitsu has been its partner on the battery cracking issue since 2013 ([Toyota](https://global.toyota/en/newsroom/corporate/39865919.html), [Electrek](https://electrek.co/2026/02/09/big-oil-is-betting-big-on-toyota-to-win-the-solid-state-battery-race/))
+- **Solid electrolyte R&D history:** Idemitsu researched all-solid-state battery elemental technologies from 2001; Toyota says Idemitsu has been its partner on the battery cracking issue since 2013 ([Toyota](https://global.toyota/en/newsroom/corporate/39865919.html))
 - **Toyota cooperation:** announced 12 October 2023, covering sulfide solid electrolyte mass-production technology and supply chain; the announcement does not mention exclusivity ([Toyota](https://global.toyota/en/newsroom/corporate/39865919.html))
 - **Lithium sulfide plant (Chiba Complex):** about ¥21.3 billion with a ¥7.1 billion METI grant; about 1,000 t per year (equivalent to about 3 GWh per year of batteries); operational June 2027 ([Electrive](https://www.electrive.com/2025/03/01/idemitsu-kosan-builds-plant-for-lithium-sulphide/))
-- **Solid electrolyte pilot plant (Chiba):** construction began in early 2026; several hundred t per year; completion scheduled for end of 2027, with operation in early 2028 ([Battery-News](https://battery-news.de/en/2026/02/03/idemitsu-starts-construction-of-pilot-plant-for-solid-electrolytes/))
-- **Partners named for the Chiba pilot plant:** Toyota, Chiyoda Corporation and Sumitomo Metal ([Battery-Tech Network](https://battery-tech.net/battery-markets-news/idemitsu-kosan-opens-new-solid-electrolyte-pilot-plant/))
+- **Large solid electrolyte pilot plant (Chiba):** final investment decision and construction start 29 January 2026; several hundred tonnes per year; completion sometime in 2027; Chiyoda Corporation EPC ([Idemitsu release](https://www.idemitsu.com/jp/news/2025/260129_en.pdf), [Reuters](https://www.reuters.com/world/asia-pacific/idemitsu-build-pilot-solid-electrolyte-plant-toyotas-evs-2026-01-29/))
+- **Construction status:** pole-raising ceremony 13 May 2026; full-scale construction underway after foundation work ([Idemitsu release](https://www.idemitsu.com/jp/news/2026/260520_en.pdf))
 - **Intended customer:** Toyota; Idemitsu says the plant's materials are intended for Toyota's all-solid-state batteries
 - **Commercialization target:** 2027 or 2028, aligned with Toyota's all-solid-state EV launch
 
@@ -43,21 +42,21 @@ Sulfide solid electrolytes are the leading candidate for high-performance all-so
 
 Idemitsu is a materials producer, not a cell maker. Lithium sulfide is the key precursor from which sulfide electrolytes such as argyrodite-type compounds are synthesized, and Idemitsu makes it from sulfur recovered in petroleum refining (see [Sulfur]({{< relref "../resources/sulfur.md" >}})). In the Toyota cooperation, Idemitsu manufactures and mass-produces the solid electrolyte while Toyota develops the batteries and vehicles. The work runs in three phases: joint development and preparation of a large pilot facility, mass production at that facility, then study of full-scale commercialization ([Toyota](https://global.toyota/en/newsroom/corporate/39865919.html)).
 
-The Chiba solid electrolyte pilot plant is the step after the lithium sulfide plant: it converts Li₂S into finished electrolyte in a controlled, large-format process. Mass-production process development is supported by Japan's NEDO agency under a green innovation program ([Battery-News](https://battery-news.de/en/2026/02/03/idemitsu-starts-construction-of-pilot-plant-for-solid-electrolytes/)).
+The Chiba solid electrolyte pilot plant is the step after the lithium sulfide plant: it converts Li₂S into finished electrolyte in a controlled, large-format process. Mass-production process development is supported by Japan's NEDO agency under a green innovation program ([Idemitsu Jan 2026 release](https://www.idemitsu.com/jp/news/2025/260129_en.pdf)). Two smaller verification plants at Chiba (Plant 1 oriented toward Toyota, Plant 2 toward other electrolyte types) continue to produce samples while the large pilot is built.
 
 ## Notable Developments
 
-- **2026-02 to 2026-10:** No newer Idemitsu or Toyota milestone (completion, capacity change, customer or financing) was found in searches through October 2026; a September 2026 article repeating the 2027–2028 target cites no primary source and is not relied on.
-- **2026-02:** Idemitsu starts construction of the Chiba solid electrolyte pilot plant (several hundred t per year, completion end of 2027); CEO Kito says the electrolyte will open a new future for mobility. ([Battery-News](https://battery-news.de/en/2026/02/03/idemitsu-starts-construction-of-pilot-plant-for-solid-electrolytes/), [Electrek](https://electrek.co/2026/02/09/big-oil-is-betting-big-on-toyota-to-win-the-solid-state-battery-race/))
+- **2026-05-13:** Pole-raising ceremony for the large Chiba solid electrolyte pilot plant; full-scale construction underway; Toyota representatives attended. ([Idemitsu release](https://www.idemitsu.com/jp/news/2026/260520_en.pdf))
+- **2026-01-29:** Final investment decision and construction start on the large solid electrolyte pilot facility; confirms 2027–2028 commercialization goal with Toyota. ([Idemitsu release](https://www.idemitsu.com/jp/news/2025/260129_en.pdf), [Reuters](https://www.reuters.com/world/asia-pacific/idemitsu-build-pilot-solid-electrolyte-plant-toyotas-evs-2026-01-29/))
 - **2025-10:** Toyota, Sumitomo Metal Mining and Idemitsu detail their path to a first all-solid-state EV in 2027 or 2028; Toyota received METI certification to manufacture the batteries in Japan. ([Electrek](https://electrek.co/2025/10/08/toyota-aims-to-launch-worlds-first-all-solid-state-ev-batteries/))
 - **2025-03:** Idemitsu announces the ¥21.3 billion lithium sulfide plant at Chiba. ([Electrive](https://www.electrive.com/2025/03/01/idemitsu-kosan-builds-plant-for-lithium-sulphide/))
 - **2023-10-12:** Toyota and Idemitsu announce cooperation on sulfide solid electrolyte mass production. ([Toyota](https://global.toyota/en/newsroom/corporate/39865919.html))
 
 ## Key People / Key Organizations
 
-### Shunichi Kito — CEO
+### Noriaki Sakai — Representative Director and President
 - **LinkedIn:** not found
-- **Role:** CEO of Idemitsu Kosan; publicly leads the solid electrolyte message ([Electrek](https://electrek.co/2026/02/09/big-oil-is-betting-big-on-toyota-to-win-the-solid-state-battery-race/))
+- **Role:** President of Idemitsu Kosan per 2026 construction releases; signs official news on the Chiba pilot plant
 - **Career (reverse-chronological):** prior roles not available in the sources reviewed
 
 ### Tetsuji Mishina — Executive Officer; Manager, Lithium Battery Material Department
@@ -76,7 +75,7 @@ The Chiba solid electrolyte pilot plant is the step after the lithium sulfide pl
 
 Roles of Mishina and Nakata are as of the previous review and were not re-verified; verify current status.
 
-### People — Last Reviewed: 2026-10-20
+### People — Last Reviewed: 2026-12-30
 
 ## Claim Verification
 
@@ -85,7 +84,7 @@ Roles of Mishina and Nakata are as of the previous review and were not re-verifi
 
 **Supporting sources:**
 - [Electrive](https://www.electrive.com/2025/03/01/idemitsu-kosan-builds-plant-for-lithium-sulphide/) — company announcement of the June 2027 target, ¥7.1 billion METI grant
-- [Battery-News](https://battery-news.de/en/2026/02/03/idemitsu-starts-construction-of-pilot-plant-for-solid-electrolytes/) — repeats the June 2027 date
+- [Idemitsu Jan 2026 release](https://www.idemitsu.com/jp/news/2025/260129_en.pdf) — Li₂S plant progress toward June 2027
 
 **Refuting / questioning sources:**
 - None found; the date has not yet been tested by completion.
@@ -113,9 +112,9 @@ Idemitsu operates at the **Precursor Chemicals → Electrolyte/Active Materials*
 
 ## Sources
 
-- [Toyota and Idemitsu Announce Cooperation Toward Solid-State Battery Mass Production — Toyota Global Newsroom (Oct 2023)](https://global.toyota/en/newsroom/corporate/39865919.html)
-- [Big oil is betting big on Toyota to win the solid-state battery race — Electrek (Feb 2026)](https://electrek.co/2026/02/09/big-oil-is-betting-big-on-toyota-to-win-the-solid-state-battery-race/)
-- [Idemitsu starts construction of pilot plant for solid electrolytes — Battery-News (Feb 2026)](https://battery-news.de/en/2026/02/03/idemitsu-starts-construction-of-pilot-plant-for-solid-electrolytes/)
+- [Final Investment Decision and Construction Start for Large Pilot Facility — Idemitsu (Jan 2026)](https://www.idemitsu.com/jp/news/2025/260129_en.pdf)
+- [Pole-Raising Ceremony for Large Pilot Facility — Idemitsu (May 2026)](https://www.idemitsu.com/jp/news/2026/260520_en.pdf)
+- [Idemitsu to build pilot solid-electrolyte plant for Toyota's EVs — Reuters (Jan 2026)](https://www.reuters.com/world/asia-pacific/idemitsu-build-pilot-solid-electrolyte-plant-toyotas-evs-2026-01-29/)
+- [Toyota and Idemitsu Announce Cooperation — Toyota (Oct 2023)](https://global.toyota/en/newsroom/corporate/39865919.html)
 - [Idemitsu Kosan builds plant for lithium sulphide — Electrive (Mar 2025)](https://www.electrive.com/2025/03/01/idemitsu-kosan-builds-plant-for-lithium-sulphide/)
-- [Idemitsu to Build Lithium Sulfide Plant — Battery-News (Mar 2025)](https://battery-news.de/en/2025/03/05/idemitsu-to-build-lithium-sulfide-plant-for-solid-state-batteries/)
 - [Toyota aims to launch world's first all-solid-state EV batteries — Electrek (Oct 2025)](https://electrek.co/2025/10/08/toyota-aims-to-launch-worlds-first-all-solid-state-ev-batteries/)

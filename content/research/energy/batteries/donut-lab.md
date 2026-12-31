@@ -1,9 +1,9 @@
 ---
 title: "Donut Lab"
 date: 2026-03-23
-lastmod: 2026-10-20
+lastmod: 2026-12-31
 draft: false
-description: "Estonia-headquartered battery company spun out of Verge Motorcycles in 2024; a September 2026 VTT test measured 409 Wh/kg on one V1.5 cell, but chemistry, cycle life and production status remain unverified and disputed."
+description: "Estonia-headquartered battery company spun out of Verge Motorcycles in 2024; VTT has verified fast charging, energy density on a V1.5 cell, module cold performance and a 2026 capacity test, but solid-state chemistry, 100k-cycle life and production shipments remain disputed."
 research_area: "energy/batteries"
 source_urls:
   - "https://electrek.co/?p=482309"
@@ -14,7 +14,7 @@ source_urls:
   - "https://electrek.co/2026/03/23/donut-lab-solid-state-battery-5-tests-no-energy-density-cycle-life/"
   - "https://electrek.co/2026/03/16/donut-lab-solid-state-battery-pack-test-verge-motorcycles/"
   - "https://www.donutlab.com/ces-battery-announcement/"
-last_reviewed: 2026-10-20
+last_reviewed: 2026-12-31
 stale_after_days: 60
 related:
   - "energy/batteries/solid-state-batteries.md"
@@ -25,7 +25,7 @@ related:
 
 ## Summary
 
-Donut Lab is an Estonia-headquartered company founded in August 2024 as a spin-off of Verge Motorcycles. At CES 2026 it announced what it called a production-ready solid-state battery with 400 Wh/kg energy density, 100,000-cycle life and very fast charging. Independent VTT tests have confirmed fast charging and thermal behaviour on cells; in September 2026 VTT measured 409.3 Wh/kg on a single V1.5 cell at a slow discharge rate. No independent party has published a chemistry determination or cycle-life data, and critics, including Electrek, dispute that the product is solid-state or in production.
+Donut Lab is an Estonia-headquartered company founded in August 2024 as a spin-off of Verge Motorcycles. At CES 2026 it announced what it called a production-ready solid-state battery with 400 Wh/kg energy density, 100,000-cycle life and very fast charging. Finland's VTT has published a series of tests on customer-supplied cells and modules (fast charging, thermal behaviour, energy density, cold discharge), but each report tests a narrow slice of performance and does not establish chemistry. Critics, including Electrek and independent commentators, still dispute solid-state status, the 100,000-cycle claim and whether production vehicles ship with Donut cells.
 
 ## Key Facts
 
@@ -48,6 +48,8 @@ The group structure, in which battery developer and launch vehicle maker share f
 
 ## Notable Developments
 
+- **2026-12:** Trade press reviews of late-2026 VTT capacity testing note the submitted 26 Ah pouch cell met its nominal ~94 Wh rating across 1C–11C charge rates but that mass, chemistry and cycle life were not measured ([Chip Dispatch](https://chipdispatch.com/articles/donut-lab-cell-clears-vtt-capacity-test-but-leaves-core-claims-untested)). Finnish financial supervisor reportedly closed its financing probe without action (per [Villanyautósok](https://villanyautosok.hu/2026/12/30/ot-perc-alatt-tele-mi-lett-a-donut-lab-csodaakkujabol/), secondary).
+- **2026-10:** VTT module test at −30 °C reported in trade press; energy retention lower than capacity retention when comparing watt-hours ([Villanyautósok](https://villanyautosok.hu/2026/12/30/ot-perc-alatt-tele-mi-lett-a-donut-lab-csodaakkujabol/)); Verge TS Pro deliveries still limited and no public teardown of a production Donut pack identified ([PCMag](https://uk.pcmag.com/cars-auto/167796/whats-up-with-donut-lab-lots-of-tests-but-no-solid-state-batteries-in-production)).
 - **2026-09-02:** Donut Lab publishes the VTT report (409.3 Wh/kg, 804.7 Wh/L, one V1.5 cell) and Intertek findings (bipolar structure, nail test). Electrek notes no cycle-life data, a slow discharge rate that favours the result, and no chemistry determination. ([Electrek](https://electrek.co/?p=482309), [Automotive World](https://www.automotiveworld.com/news/donut-lab-solid-state-battery-passes-intertek-nail-test/))
 - **2026-06:** Donut Lab says it is ramping toward gigawatt-hour annual production by end of 2026, which Wikipedia notes contradicts its January claim of GWh-scale production already under way. ([Wikipedia](https://en.wikipedia.org/wiki/Verge_Motorcycles))
 - **2026-04:** Former Nordic Nano commercial chief Lauri Peltola files a criminal complaint alleging the independently tested battery was an older generation abandoned by Donut and its partners; Donut Lab denies wrongdoing. ([Electrek](https://electrek.co/?p=482309)) Helsingin Sanomat reports the battery was still in development and the companies lacked manufacturing equipment, per Wikipedia (allegation).
@@ -105,7 +107,7 @@ The group structure, in which battery developer and launch vehicle maker share f
 
 Details for Piippo, Tuomo Lehtimäki and Bhuskute are as of the previous review and were not re-verified.
 
-### People — Last Reviewed: 2026-10-20
+### People — Last Reviewed: 2026-12-30
 
 
 
@@ -190,6 +192,8 @@ Donut Lab operates at the **Cell Manufacturing → Pack Assembly** layers, with 
 - [Donut Lab's solid-state battery confirms 0–80% charge in 4.5 min — Electrek (Feb 23, 2026)](https://electrek.co/2026/02/23/donut-lab-vtt-solid-state-battery-test-results-fast-charging/)
 - [Donut Lab solid-state battery survives 100°C discharge — Electrek (Mar 2, 2026)](https://electrek.co/2026/03/02/donut-lab-solid-state-battery-high-temperature-test-vtt/)
 - [Donut Lab solid-state battery retains 97.7% charge after 10 days — Electrek (Mar 9, 2026)](https://electrek.co/2026/03/09/donut-lab-solid-state-battery-self-discharge-test-vtt/)
+- [Donut Lab cell clears VTT capacity test, core claims untested — Chip Dispatch (Dec 2026)](https://chipdispatch.com/articles/donut-lab-cell-clears-vtt-capacity-test-but-leaves-core-claims-untested)
+- [What's Up With Donut Lab? — PCMag (Oct 2026)](https://uk.pcmag.com/cars-auto/167796/whats-up-with-donut-lab-lots-of-tests-but-no-solid-state-batteries-in-production)
 - [Inside Donut Lab's 400 Wh/kg Claims & Missing Test Details — Geeky Gadgets](https://www.geeky-gadgets.com/solid-state-battery-donut-lab-2026/)
 - [Donut Lab Passes First Independent Test — But Hardest Claims Still Unproven — EVXL (Feb 25, 2026)](https://evxl.co/2026/02/25/donut-labs-solid-state-battery-test/)
 - [Solid State Battery Announcement — Verge Motorcycles](https://www.vergemotorcycles.com/gl_en/solid-state-battery-announcement/)
