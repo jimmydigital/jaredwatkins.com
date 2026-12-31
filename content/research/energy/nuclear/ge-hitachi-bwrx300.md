@@ -1,16 +1,16 @@
 ---
 title: "GE Vernova Hitachi — BWRX-300"
 date: 2026-03-25
-lastmod: 2026-03-25
+lastmod: 2026-12-30
 draft: false
-description: "GE Vernova / Hitachi joint venture 300 MW boiling water SMR; world's first grid-scale SMR with active construction approval — Ontario Power Generation Darlington construction license issued April 2025, provincial approval May 2025; commercial operation target end of 2029; also under active licensing in Poland, UK, Sweden, and multiple US utility applications. Most advanced Western SMR on path to commercial operation."
+description: "GE Vernova / Hitachi 300 MWe BWR SMR; Darlington Unit 1 under construction in Ontario (OPG warned Nov 2026 it will miss the Oct 2030 COD target and CAD 7.7B budget); Sept 2026 NRC construction permit CPAR-2 for TVA Clinch River (first US BWRX-300 permit); international pipeline includes Poland, UK, Sweden, and Blue Energy's Victoria TX gas-plus-nuclear project."
 research_area: "energy/nuclear"
 source_urls:
   - "https://www.gevernova.com/nuclear/carbon-free-power/bwrx-300-small-modular-reactor"
   - "https://www.gevernova.com/news/press-releases/ge-vernova-hitachi-bwrx-300-small-modular-reactor-approved-construction-province-ontario-opg"
   - "https://www.opg.com/projects-services/projects/nuclear/smr/darlington-smr/"
   - "https://www.ans.org/news/2025-04-09/article-6922/ontario-power-generation-issues-license-to-build-an-smr-at-darlington/"
-last_reviewed: 2026-08-27
+last_reviewed: 2026-12-30
 stale_after_days: 90
 related:
   - "energy/nuclear/_index.md"
@@ -36,13 +36,13 @@ GE Vernova Hitachi Nuclear Energy (GEH) is a joint venture between GE Vernova an
   - Owner/operator: Ontario Power Generation (OPG)
   - CNSC construction license: **April 4, 2025**
   - Provincial construction approval: **May 8, 2025**
-  - Commercial operation target: **End of 2029**
+  - Commercial operation target: **End of 2029** (official OPG target; **Nov 10, 2026 project update says Unit 1 will miss the previously disclosed October 2030 COD date and CAD 7.7B budget** — revised schedule/cost expected mid-2027)
   - Series commitment: Up to 4 units at Darlington; Unit 1 first
   - Financing: Canada Growth Fund + Building Ontario Fund equity commitment (October 2025)
-- **US deployment — TVA Clinch River (UPDATED — significant 2026 progress):**
-  - NRC draft safety evaluation **January 16, 2026**; final SEIS **April 6, 2026**; advanced SER **May 29, 2026**; **Final Safety Evaluation Report June 25, 2026**; **mandatory hearing held August 13, 2026**; **construction permit decision targeted Fall 2026**
-  - NRC staff **recommended issuance** of the construction permit, finishing ahead of the November projection with review hours cut from ~25,000 to ~16,500. ACRS flagged items for the operating-licence stage, notably **natural-circulation stability testing at startup and low power**
-  - **⚑ The permit had NOT been issued as of August 27, 2026.** A staff recommendation plus a completed mandatory hearing is not a permit
+- **US deployment — TVA Clinch River:**
+  - **NRC issued Construction Permit No. CPAR-2 September 28, 2026** — first US construction permit for a BWRX-300; NRC completed review in **14 months** (four months ahead of its schedule). TVA still needs a separate operating license before fuel load
+  - Prior milestones: Final SER **June 25, 2026**; mandatory hearing **August 13, 2026**. ACRS flagged operating-license items including **natural-circulation stability testing at startup and low power**
+  - Commercial operation targeted for the **early 2030s** (no construction start date announced as of late 2026)
 - **US deployment — Blue Energy "gas-plus-nuclear," Victoria TX (NEW):**
   - **August 13, 2026** agreement with [Blue Energy]({{< relref "blue-energy.md" >}}) advancing a **2.5 GW** project to the engineering, licensing and safety-analysis phase
   - **Two GE Vernova 7HA.02 gas turbines (~1 GW, COD 2030)** plus **up to five BWRX-300s (~1.5 GW, COD from 2032)**; initial offtake is a nearby data center
@@ -51,7 +51,7 @@ GE Vernova Hitachi Nuclear Energy (GEH) is a joint venture between GE Vernova an
 - **Fuel:** Standard low-enriched uranium (LEU) — established global supply chain; no HALEU dependency
 - **EPC contractor:** Not yet named for Darlington Unit 1 (GEH serves as technology provider; OPG is owner-operator and will select EPC)
 - **European supply chain (NEW):** **June 17, 2026** — expanded collaboration with **Velan** covering Reactor Integral Isolation Valves (RIIV) and Containment Isolation Valves (CIV) for European BWRX-300 deployments, explicitly including **Poland** (ORLEN Synthos Green Energy, at least 24 units planned), building on Velan's Darlington work. Value and delivery dates not disclosed
-- **Darlington construction progress (2026):** TBM "Harriet Brooks" arrived on site in July; on-site pre-assembly and fabrication buildings complete; DPSC structural steel modules in offsite production with first basemat deliveries underway; excavation continuing on the reactor building, forebay and cooling-water launch shafts; site grading complete for three further units. A 3.4 km condenser cooling-water tunnel is to be bored; the reactor building basemat sits 35 m below grade
+- **Darlington construction progress (2026):** **April 22, 2026** — 2.1M-pound basemat module set in the reactor shaft (first new Canadian nuclear foundation in 30+ years); **March 2026** CNSC cleared Regulatory Hold Point 1; TBM assembled Q3 2026 with tunneling expected to start Q4 2026; first turbine building pour completed. **Nov 10, 2026:** OPG disclosed first-of-a-kind engineering and supply-chain pressures; Unit 1 **no longer expected** on the October 2030 COD timeline or within the CAD 7.7B Unit 1 budget; comprehensive cost/schedule reassessment targeted **mid-2027**
 
 ## What It Is / How It Works
 
@@ -69,6 +69,9 @@ GE Vernova Hitachi Nuclear Energy (GEH) is a joint venture between GE Vernova an
 
 ## Notable Developments
 
+- **2026-11-10:** OPG **Darlington Unit 1 schedule and budget pressure** — company says Unit 1 will miss the disclosed October 2030 commercial-operation target and CAD 7.7B budget; revised outlook expected by mid-2027. ([OPG Darlington SMR project page](https://www.opg.com/projects-services/projects/nuclear/smr/darlington-smr/))
+- **2026-09-28:** NRC issues **Construction Permit CPAR-2** to TVA for Clinch River BWRX-300 — first US BWRX-300 construction permit; 14-month review. ([NRC](https://www.nrc.gov/about-nrc/news-releases/2026/26-079); [GE Vernova](https://www.gevernova.com/news/press-releases/nrc-issues-first-us-construction-permit-bwrx-300-small-modular-reactor-tva-clinch-river))
+- **2026-04-22:** Darlington Unit 1 **basemat lift** — modular 2.1M-pound foundation installed 35 m below grade. ([OPG story](https://www.opg.com/projects-services/projects/story/laying-the-foundation-for-the-g7s-first-small-modular-reactor/))
 - **2026-08-13:** **Blue Energy and GE Vernova Hitachi sign an agreement launching the next phase** of the 2.5 GW Victoria, Texas gas-plus-nuclear project — two 7HA.02 gas turbines (~1 GW, COD 2030) plus up to five BWRX-300s (~1.5 GW, COD from 2032); FID targeted 2027. ([GE Vernova](https://www.gevernova.com/news/press-releases/blue-energy-ge-vernova-hitachi-launch-next-phase-gas-plus-nuclear-project); [WNN](https://www.world-nuclear-news.org/articles/blue-energy-ge-vernova-take-gas-plus-nuclear-collaboration-to-next-stage); [POWER](https://www.powermag.com/texas-2-5-gw-gas-plus-nuclear-project-proceeds-to-engineering-licensing-phase/))
 - **2026-08-13:** NRC holds the **mandatory hearing** on TVA's Clinch River construction permit; decision targeted Fall 2026. ([NRC](https://www.nrc.gov/reactors/new-reactors/advanced/who-were-working-with/applicant-projects/clinch-river))
 - **2026-06-25:** NRC issues the **Final Safety Evaluation Report** for Clinch River, with staff recommending issuance of the construction permit — completed ahead of schedule and under budgeted review hours. ([ANS](https://www.ans.org/news/2026-07-01/article-8174/clinch-river-construction-permit-recommendation-follows-safety-evaluation/))
@@ -89,7 +92,7 @@ GEH is a corporate joint venture, not a startup with founder-CEO dynamics. Key i
 - **Hitachi, Ltd.:** Japanese industrial conglomerate; holds ~40% of GEH JV; brings precision manufacturing capability and Asian market relationships
 - **OPG (deployment partner):** Ken Hartwick, President & CEO of Ontario Power Generation — the ultimate operator of the first BWRX-300; OPG's execution quality will determine whether Darlington Unit 1 validates the SMR cost thesis
 
-### People — Last Reviewed: 2026-03-25
+### People — Last Reviewed: 2026-12-30
 
 ## Supply Chain Position
 
@@ -127,7 +130,7 @@ GEH sits at the **Reactor Technology Provider** layer, licensing and supplying t
 
 **Refuting / questioning:** No SMR has ever been built to validate schedule projections; the Darlington tunnel boring (2026 start) and underground construction add schedule complexity; any major equipment supply chain disruption (especially large forgings from Japan Steel Works) could slip the schedule
 
-**Summary:** 2029 is the official and publicly committed target; 2031 is a reasonable conservative estimate for first-of-kind construction. Darlington is closer to schedule execution than any other Western SMR; track the 2026 tunnel boring and major component delivery milestones.
+**Summary:** OPG's November 2026 disclosure confirms Unit 1 will slip past October 2030; treat **2031+** as the credible window until the mid-2027 reassessment lands. Darlington remains the leading Western SMR build; TVA's September 2026 permit is the first US authorization for the design.
 
 ## Sources
 
@@ -138,6 +141,8 @@ GEH sits at the **Reactor Technology Provider** layer, licensing and supplying t
 - [OPG Gets Final Permission to Construct — ANS Nuclear Newswire (May 2025)](https://www.ans.org/news/2025-05-12/article-7014/opg-gets-final-permission-to-construct-first-north-american-smr/)
 - [Canada Approves First Grid-Scale SMR Construction — Power Magazine](https://www.powermag.com/canada-approves-first-grid-scale-smr-construction-at-darlington/)
 - [GEH BWRX-300 Approved for Construction — Neutron Bytes (May 2025)](https://neutronbytes.com/2025/05/17/geh-bwrx-300-smr-approved-for-construction-at-opgs-darlingtion-site/)
+- [NRC Issues Clinch River Construction Permit — NRC (Sept 2026)](https://www.nrc.gov/about-nrc/news-releases/2026/26-079)
+- [Darlington SMR project update — OPG (Nov 2026)](https://www.opg.com/projects-services/projects/nuclear/smr/darlington-smr/)
 
 ## See Also
 

@@ -1,7 +1,7 @@
 ---
 title: "Model Internals: Weights, MoE, and How Inference Works"
 date: 2026-06-10
-lastmod: 2026-06-10
+lastmod: 2026-12-30
 draft: false
 description: "What a trained model actually is on disk, how transformer layers are structured beyond 'a matrix of weights', how Mixture of Experts builds on dense transformers, and how a model server turns a text query into output tokens — including what's different about serving MoE vs. dense models."
 research_area: "local-llm-finetuning/fundamentals"
@@ -11,7 +11,7 @@ source_urls:
   - "https://arxiv.org/abs/2407.06204"
   - "https://llama.cpp/docs"
   - "https://ollama.com/docs"
-last_reviewed: 2026-06-10
+last_reviewed: 2026-12-30
 stale_after_days: 180
 ---
 
@@ -166,7 +166,7 @@ In practice, analysis of trained MoE models shows:
 
 The original MoE design uses a small number of large experts (8 experts each the size of a 7B MLP — Mixtral). Later designs diverged:
 
-**Fine-grained MoE (DeepSeek, Qwen3.5):** Many more, smaller experts. DeepSeek-V3 uses 256 experts with 8 active per token. The experts are smaller individually, but having more of them allows finer-grained specialization. Qwen3.5 similarly uses 256 experts. This improves routing precision at the cost of increased routing overhead and more complex load balancing.
+**Fine-grained MoE (DeepSeek, Qwen3):** Many more, smaller experts. DeepSeek-V3 uses 256 experts with 8 active per token; **Qwen3-30B-A3B** uses 128 experts with **8 active** (30B total / ~3B active). Finer expert counts improve routing precision at the cost of load-balancing overhead and worse memory locality at inference.
 
 **Shared experts (DeepSeek):** Some experts are always active for every token, regardless of routing. DeepSeek-V3 has 1 shared expert plus 8 routed expert slots (from 255 non-shared experts). The shared expert handles common patterns; the routed experts handle specialization. This prevents the situation where every token's common syntactic needs must be redundantly learned by every expert.
 
@@ -228,7 +228,7 @@ GGUF supports multiple quantization levels, named by convention:
 
 The `_K` suffix denotes k-quants — a more sophisticated quantization scheme that applies different precision to different tensors based on their sensitivity. Attention projection weights get higher precision than less sensitive layers. The `_M` suffix (medium) denotes a specific k-quant variant. `IQ` formats use an "importance matrix" computed from calibration data to allocate precision where it matters most.
 
-**For the network engineer specialist deployment:** Q4_K_M is the standard recommendation — approximately 4.1 GB on disk, runs at 18–28 tokens/second on M3/M4 Pro. Q5_K_M is worth the extra ~700 MB if command accuracy on edge cases is critical.
+**For the network engineer specialist deployment:** Q4_K_M is the standard recommendation — approximately 4.1 GB on disk; on Apple Silicon, expect roughly 18–30 tokens/second for a 7–8B Q4 model on M3/M4/M5 class chips (unified memory bandwidth bound). Q5_K_M is worth the extra ~700 MB if command accuracy on edge cases is critical.
 
 ### MoE in GGUF
 
@@ -338,6 +338,12 @@ For a MoE model (e.g., Mistral Small 4), step 4 would additionally include:
 ```
 
 The routing decision is different for every token and every layer — "show" routes differently than "ospf" routes differently than "neighbor", potentially hitting different expert specializations across all 32 layers, 2 experts per layer = up to 64 expert activations per output token.
+
+## Notable Developments
+
+- **2025-2026:** **Qwen3** and **Llama 4** make MoE the default at frontier scale while **dense 8B–14B** checkpoints remain the practical fine-tuning path on laptops
+- **2025-2026:** **llama.cpp** / **Ollama** / **MLX** continue as the dominant local stacks; GGUF remains the interchange format for quantized edge deployment
+- **2026:** Speculative decoding and continuous batching (vLLM, SGLang) are standard in server deployments; single-user Ollama on Mac still runs one decode stream unless draft models are configured
 
 ## Sources
 

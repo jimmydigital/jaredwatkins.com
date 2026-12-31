@@ -1,12 +1,15 @@
 ---
 title: "Evaluating a Fine-Tuned Network Expert Model"
 date: 2026-06-11
-lastmod: 2026-06-11
+lastmod: 2026-12-30
 draft: false
-description: "How to measure whether your fine-tuned network engineer specialist model is actually better than the base model — building an eval set, scoring command accuracy, running regression tests, and deciding when the model is good enough to deploy."
+description: "How to measure whether your fine-tuned network engineer specialist model beats the base checkpoint — domain eval sets, CLI-centric scoring, general-capability regression, and go-live thresholds."
 research_area: "local-llm-finetuning/fundamentals"
-source_urls: []
-last_reviewed: 2026-06-11
+source_urls:
+  - "https://github.com/EleutherAI/lm-evaluation-harness"
+  - "https://github.com/open-compass/opencompass"
+  - "https://ollama.com/docs/api"
+last_reviewed: 2026-12-30
 stale_after_days: 180
 ---
 
@@ -89,7 +92,7 @@ def command_presence_score(prediction: str, reference_commands: list[str]) -> fl
 
 ### Semantic scoring for config blocks
 
-Config generation outputs are longer and have valid syntactic variations — a BGP config can use either set-style or hierarchical notation. Use an LLM judge for these: prompt a capable model (GPT-4, Claude 3.5) with the question, the model's answer, and the reference answer, asking it to score 0–3 on functional equivalence and syntactic correctness. This is slower and more expensive but necessary for config generation evaluation.
+Config generation outputs are longer and have valid syntactic variations — a BGP config can use either set-style or hierarchical notation. Use an **LLM-as-judge** for these: prompt a stronger model (frontier API or a larger local checkpoint) with the task, reference, and candidate answer; score functional equivalence and syntax on a fixed rubric. Judges drift with model version — pin the judge model id and re-baseline when you change it.
 
 ```python
 JUDGE_PROMPT = """You are evaluating a network engineer AI assistant's response to a configuration task.
@@ -128,7 +131,7 @@ Fine-tuning on a narrow domain can degrade the model's broader reasoning ability
 
 **Minimum regression checks:**
 
-1. **Basic reasoning:** 20–30 questions from a general reasoning test (math word problems, simple logical deductions). The fine-tuned model shouldn't regress more than 5% from the base model.
+1. **Basic reasoning:** Run a small slice of a public harness (**lm-evaluation-harness** tasks such as GSM8K or MMLU subject subsets, or an OpenCompass config) on base vs fine-tuned. The fine-tuned model shouldn't regress more than ~5% on the same tasks at the same quantization.
 
 2. **English prose quality:** Ask the model to write a short explanation of a concept unrelated to networking. Check that it's still coherent, grammatically correct, and appropriately structured.
 
@@ -193,9 +196,9 @@ def run_eval(model_name: str, eval_set_path: Path) -> dict:
         "n_examples": len(eval_set)
     }
 
-# Compare base model vs. fine-tuned
-base_results = run_eval("llama3.1:8b", Path("eval_set_juniper.json"))
-finetuned_results = run_eval("juniper-expert", Path("eval_set_juniper.json"))
+# Compare base model vs. fine-tuned (use your Ollama model names)
+base_results = run_eval("llama3.1:8b-instruct-q4_K_M", Path("eval_set_juniper.json"))
+finetuned_results = run_eval("juniper-expert:latest", Path("eval_set_juniper.json"))
 
 print(f"Base model exact match: {base_results['exact_match_accuracy']:.1%}")
 print(f"Fine-tuned exact match: {finetuned_results['exact_match_accuracy']:.1%}")
@@ -237,3 +240,8 @@ As you iterate on training data and hyperparameters, keep a simple results log:
 ```
 
 This log is more valuable than any individual eval score — it shows which data investments paid off and whether you're trading general capability for specialist performance.
+
+## Notable Developments
+
+- **2025-2026:** **lm-evaluation-harness** and **OpenCompass** remain the standard open toolchains for general regression; domain CLI evals still require custom exact-match scorers
+- **2025-2026:** Local eval via **Ollama HTTP API** (`/api/chat`, `stream: false`) is sufficient for nightly regression on a Mac; pin `temperature: 0` in the `options` block for reproducibility

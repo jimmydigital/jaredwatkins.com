@@ -1,11 +1,11 @@
 ---
 title: "Research Section Changelog"
 date: 2026-04-04
-lastmod: 2026-12-23
+lastmod: 2026-12-30
 draft: false
 description: "Timestamped log of additions and modifications to the Research knowledge base."
 research_area: "research"
-last_reviewed: 2026-10-21
+last_reviewed: 2026-12-30
 stale_after_days: 90
 outputs:
   - HTML
@@ -18,6 +18,9 @@ sitemap:
 
 > **⚠ Disclaimer:** This entry may be incomplete, out of date, or inaccurate. It is AI-maintained on a best-effort basis. Do not rely on it as a sole source — verify claims independently using the sources listed below.
 
+- **2026-12-30:** Created [Model Abliteration]({{< relref "local-llm-finetuning/fundamentals/model-abliteration.md" >}}) — directional ablation theory (Arditi et al.), weight orthogonalization pipeline, Heretic and llm-abliteration tooling, hardware, refinements (norm-preserving, ARA), risks, and popular HF variant families
+- **2026-12-30:** Refreshed next five oldest research entries by `lastmod` (local LLM fine-tuning) — [LLM Pretraining]({{< relref "local-llm-finetuning/fundamentals/llm-pretraining.md" >}}) (Qwen3/Llama 4/Muse post-training context), [Model Internals]({{< relref "local-llm-finetuning/fundamentals/model-internals.md" >}}) (Qwen3 MoE, Apple Silicon throughput), [Temperature and Sampling]({{< relref "local-llm-finetuning/fundamentals/temperature-and-sampling.md" >}}) (reasoning two-phase sampling), [Dataset Formats]({{< relref "local-llm-finetuning/training-data/dataset-formats.md" >}}) (chat templates, messages schema), [Evaluation and Testing]({{< relref "local-llm-finetuning/fundamentals/evaluation-and-testing.md" >}}) (lm-eval harness, judge pinning)
+- **2026-12-30:** Refreshed five oldest nuclear entries by `lastmod` — [Blue Energy]({{< relref "energy/nuclear/blue-energy.md" >}}) (NRC CPA Part 1 accepted, \$110M TANEO award), [GE Vernova Hitachi]({{< relref "energy/nuclear/ge-hitachi-bwrx300.md" >}}) (BWRX-300: TVA Clinch River construction permit, Darlington schedule/budget warning), [Kairos Power]({{< relref "energy/nuclear/kairos-power.md" >}}) (\$643M financing, Samsung C&amp;T EPC partnership), [Oklo]({{< relref "energy/nuclear/oklo.md" >}}) (Q3 2026 liquidity and DOE-path timing), [X-energy]({{< relref "energy/nuclear/x-energy.md" >}}) (Seadrift construction permit CPAR-3)
 - **2026-12-23:** Expanded [Enphase Energy]({{< relref "enphase.md" >}}) — solar, storage, EV charging and software product lines; Infineon named as IQ SST GaN supplier.
 - **2026-12-23:** Created [Heron Power]({{< relref "heron-power.md" >}}) (4.2 MW SST), [DG Matrix]({{< relref "dg-matrix.md" >}}) (multi-port SST), [Enphase Energy]({{< relref "enphase.md" >}}) (GaN SST); added Powercore to [Tesla Megapack]({{< relref "tesla-megapack.md" >}}) and interconnection and bidirectional sections to [Solid-State Transformers]({{< relref "datacenters/power-infrastructure/solid-state-transformers.md" >}}).
 - **2026-12-23:** Created [Solid-State Transformers]({{< relref "datacenters/power-infrastructure/solid-state-transformers.md" >}}) — MV AC to 800 VDC; vendors by size from 200 kW to 7.4 MW.
